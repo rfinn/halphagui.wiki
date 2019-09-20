@@ -9,3 +9,12 @@
 more to come
 
 video of session start to finish
+
+# Uncataloged Object
+
+we see some galaxies with Halpha emission that are not in AGC or NSA
+want to keep track of these. The goal would be to add them to AGC and then redo analysis for field with these included
+
+- To add an uncataloged object, move the mouse over the object in the coadd window.  
+- press 'u' 
+- this will create a table with id, x, y, ra, dec.  A fits version of the table gets written every time a new object is added.  The file - halpha-uco.... .fits - is stored in the current directory
