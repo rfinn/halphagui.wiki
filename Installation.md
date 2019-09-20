@@ -8,3 +8,8 @@
 * ginga
 * pyqt5
 * datetime
+
+
+### Required Software
+* galfit
+
