@@ -12,10 +12,12 @@ video of session start to finish
 
 # Uncataloged Objects!
 
-We see some galaxies with H-alpha emission that are not in AGC or NSA
-want to keep track of these. The goal would be to add them to AGC and then redo analysis for field with these included.  
+- We see some galaxies with H-alpha emission that are not in the AGC or NSA catalogs.
+We want to keep track of these. 
 
-After you have selected the galaxies in the field of view, you should scan the Halpha image for any additional extended or point sources that show narrow-band emission.
+- The goal would be to add them to AGC and then redo analysis for field with these included.  
+
+- After you have selected the galaxies in the field of view, you should scan the H-alpha image for any additional extended or point sources that show narrow-band emission.
 
 - To add an uncataloged object, move the mouse over the object in the coadd window.  
   - press 'u' 
