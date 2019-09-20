@@ -1,15 +1,19 @@
-Welcome to the halphagui wiki!
+halphagui was developed to help streamline the analysis of Halpha narrow-band imaging data.  The software take the coadded R and Halpha images, and then 
+* determines the filter ratio
+* creates a continuum subtracted image
+* fits the PSF in both images
+* identifies galaxies in the FOV that have the right redshift
 
-# Installation
+The user can then step through each galaxy to
+* create a mask
+* run galfit to fit a single-component sersic profile
+* use the ellipse geometry from galfit to measure flux in elliptical apertures
+* fit the ellipse geometry using photutils
+* measure photometry for this second ellipse
+* fit radial profiles and measure assorted isophotal quantities
+* save measurements in a fits table
 
-### Required Python Modules
-* numpy
-* matplotlib
-* astropy 
-* scipy
-* ginga
-* pyqt5
-* datetime
+
 
 ### Required Software
 * galfit
