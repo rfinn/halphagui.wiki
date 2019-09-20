@@ -1,6 +1,6 @@
-# Installation
 
-### Required Python Modules
+
+## Required Python Modules
 * numpy
 * matplotlib
 * astropy 
