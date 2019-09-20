@@ -10,7 +10,7 @@ more to come
 
 video of session start to finish
 
-# Uncataloged Object
+# Uncataloged Objects!
 
 We see some galaxies with H-alpha emission that are not in AGC or NSA
 want to keep track of these. The goal would be to add them to AGC and then redo analysis for field with these included.  
