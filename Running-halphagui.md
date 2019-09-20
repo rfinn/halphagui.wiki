@@ -1,11 +1,13 @@
-# Running the gui with Siena coadds
 
 
-# Running gui with Union coadds
+
+# Starting with Union coadds
+
+If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
 * calibrate zeropoint
 * normalize images by exposure time - code expects images in units of ADU/s
 
-
+# Starting the gui
 more to come
 
 video of session start to finish
