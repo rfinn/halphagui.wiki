@@ -14,7 +14,3 @@ The user can then step through each galaxy to
 * save measurements in a fits table
 
 
-
-### Required Software
-* galfit
-
