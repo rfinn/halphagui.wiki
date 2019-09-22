@@ -101,4 +101,5 @@ export QT_API=pyqt5
 
 ## Required Software
 * galfit
+* source extractor
 
