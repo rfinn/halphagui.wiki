@@ -10,8 +10,19 @@
 * datetime
 * ginga
 
+### photutils
+I ran into errors when installing with pip, so instead I did:
+```
+conda install photutils -c astropy
+```
+And ran tests:
 
-## Ginga installation
+```
+>>> import photutils
+>>> photutils.test()
+```
+For more details, see https://photutils.readthedocs.io/en/stable/install.html
+### Ginga installation
 
 see here https://ginga.readthedocs.io/en/stable/install.html
   * I installed on my debian system using 
