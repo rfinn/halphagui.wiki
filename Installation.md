@@ -5,7 +5,7 @@
 * matplotlib
 * astropy 
 * scipy
-* ginga
+* ginga: see here https://ginga.readthedocs.io/en/stable/install.html
 * pyqt5
 * datetime
 
