@@ -8,7 +8,12 @@
 * scipy
 * pyqt5
 * datetime
-* ginga: see here https://ginga.readthedocs.io/en/stable/install.html
+* ginga
+
+
+## Ginga installation
+
+see here https://ginga.readthedocs.io/en/stable/install.html
   * I installed on my debian system using 
 ```
 conda install ginga -c conda-forge
@@ -73,6 +78,16 @@ sudo aptitude install libxkbcommon-x11-0
 ```
 sudo aptitude install libqt5gui5
 ```
+* still no luck
+```
+sudo aptitude install libqt5designer5
+```
+
+
+```
+export QT_API=pyqt5
+```
+
 ## Required Software
 * galfit
 
