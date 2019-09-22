@@ -4,6 +4,7 @@
 * numpy
 * matplotlib
 * astropy 
+* photutils
 * scipy
 * ginga: see here https://ginga.readthedocs.io/en/stable/install.html
   * I installed on my debian system using 
