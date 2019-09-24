@@ -78,7 +78,7 @@ This pop up two figures like these:
 
 ![figure 2 from getzp.py](https://github.com/rfinn/halphagui/blob/master/for_wiki/getzp-fig2.png)
 
-### Calibrate ZP for H-alpha image (not continuum subtracted)
+### Repeat ZP Calibration for the H-alpha image (not continuum subtracted)
 
 ```
 %run ~/github/HalphaImaging/getzp.py --image Ha_final.fits --instrument h --filter r --nexptime  
