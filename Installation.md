@@ -17,7 +17,7 @@ I ran into errors when installing with pip, so instead I did:
 ```
 conda install photutils -c astropy
 ```
-And ran tests:
+And was able to successfully run these tests: 
 
 ```
 >>> import photutils
