@@ -1,7 +1,4 @@
 
-
-# Uncataloged Objects!
-
 - We see some galaxies with H-alpha emission that are not in the AGC or NSA catalogs.
 We want to keep track of these. 
 
