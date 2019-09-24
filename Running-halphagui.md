@@ -20,11 +20,6 @@ Run sextractor, get Pan-STARRS catalog, and then computer photometric ZP
  from within ipython: 
  %run ~/github/Virgo/programs/getzp.py --image pointing031-r.coadd.fits --instrument i 
 
- 
- 
- The y intercept is -1*ZP. 
- 
-
 optional arguments:
   -h, --help            show this help message and exit
   --image IMAGE         Image for ZP calibration
