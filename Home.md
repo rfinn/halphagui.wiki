@@ -1,4 +1,4 @@
-halphagui was developed to help streamline the analysis of Halpha narrow-band imaging data.  The software take the coadded R and Halpha images, and then 
+halphagui was developed to help streamline the analysis of Halpha narrow-band imaging data.  The software takes the coadded R and Halpha images, and then 
 * determines the filter ratio
 * creates a continuum subtracted image
 * fits the PSF in both images
