@@ -8,7 +8,7 @@ python ~/github/halphagui/testing/halphamain.py 0
 * the zero means we are NOT in testing mode.
 * if this is set to 1, then halphamain will try to load a bunch of files that it probably won't be able to find.
 
-# First Steps
+# First Steps - global settings
 * Enter prefix into the prefix text box - this should be the group/cluster name if you are analyzing a group.  not sure what to do yet for the Virgo galaxies...
 * in setup menu, select:
   * the R image 
