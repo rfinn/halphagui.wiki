@@ -3,7 +3,8 @@
 
 # Starting with Union coadds
 If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
-* calibrate zeropoint of R-band image
+
+### Calibrate zeropoint of R-band image
 
 This uses a program called getzp.py.  The help file is
 
@@ -84,7 +85,7 @@ This pop up two figures like these:
 
 ![figure 2 from getzp.py](https://github.com/rfinn/halphagui/blob/master/for_wiki/getzp-fig2.png)
 
-* calibrate ZP for H-alpha image (not continuum subtracted)
+### Calibrate ZP for H-alpha image (not continuum subtracted)
 
 ```
 %run ~/github/HalphaImaging/getzp.py --image Ha_final.fits --instrument h --filter r --nexptime  
