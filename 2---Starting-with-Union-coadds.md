@@ -1,8 +1,5 @@
 
-
-
-# Starting with Union coadds
-If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
+If you are starting with coadds from Becky, we need to solve for the photometric zeropoint before starting the gui.
 
 ### Quick overview of getzp.py
 
