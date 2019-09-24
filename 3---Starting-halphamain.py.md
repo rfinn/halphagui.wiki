@@ -9,8 +9,13 @@ python ~/github/halphagui/testing/halphamain.py 0
 * if this is set to 1, then halphamain will try to load a bunch of files that it probably won't be able to find.
 
 # First Steps
-1.  Enter prefix - this should be the group/cluster name if you are analyzing a group.  not sure what to do yet for the Virgo galaxies...
-2.  select Halpha filter - if you don't know the filter, you should be able to find it in the Halpha image header or the observing log.
+* Enter prefix into the prefix text box - this should be the group/cluster name if you are analyzing a group.  not sure what to do yet for the Virgo galaxies...
+* in setup menu, select:
+  * the R image 
+  * the Halpha image
+  * the NSA catalog
+  * the AGC catalog path
+* select the Halpha filter - if you don't know the filter, you should be able to find it in the Halpha image header or the observing log.
 
 # Determine Filter ratio
 
