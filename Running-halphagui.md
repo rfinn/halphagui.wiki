@@ -4,9 +4,9 @@
 # Starting with Union coadds
 If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
 
-### Calibrate zeropoint of R-band image
+### Quick overview of getzp.py
 
-This uses a program called getzp.py.  The help file is
+We will use the program called getzp.py.  The help file is
 
 ```
 
@@ -39,7 +39,7 @@ optional arguments:
   --d D                 Locates path of default config files.  Default is ~/github/HalphaImaging/astromatic
 
 ```
-
+### Calibrate zeropoint of R-band image
 To run on the R-band image, type something like the following (your image name will be different).
 
 ```
