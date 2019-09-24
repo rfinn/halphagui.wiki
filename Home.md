@@ -4,6 +4,7 @@ halphagui was developed to help streamline the analysis of Halpha narrow-band im
 * fits the PSF in both images
 * identifies galaxies in the FOV that have the right redshift
 
+
 The user can then step through each galaxy to
 * create a mask
 * run galfit to fit a single-component sersic profile
