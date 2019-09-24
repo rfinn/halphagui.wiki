@@ -6,7 +6,7 @@ If you are starting with coadds from Becky, there are a few things we need to do
 
 ### Quick overview of getzp.py
 
-We will use the program called getzp.py.  The help file is
+We will use the program called getzp.py that is in the [HalphaImaging repository](https://github.com/rfinn/HalphaImaging).  The help file is
 
 ```
 
