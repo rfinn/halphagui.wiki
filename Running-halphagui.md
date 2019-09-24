@@ -5,7 +5,14 @@
 
 If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
 * calibrate zeropoint
-* normalize images by exposure time - code expects images in units of ADU/s
+
+```
+%run ~/github/HalphaImaging/getzp.py --image R_final.fits --instrument h --filter R --nexptime          
+
+```
+![figure 1 from getzp.py](https://github.com/rfinn/halphagui/blob/master/for_wiki/getzp-fig1.png)
+
+![figure 2 from getzp.py](https://github.com/rfinn/halphagui/blob/master/for_wiki/getzp-fig2.png)
 
 # Starting the gui
 more to come
