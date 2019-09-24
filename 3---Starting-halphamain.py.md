@@ -17,9 +17,9 @@ python ~/github/halphagui/testing/halphamain.py 0
   * the AGC catalog path
 * select the Halpha filter - if you don't know the filter, you should be able to find it in the Halpha image header or the observing log.
 
-# Determine Filter ratio
+# Determine Filter Ratio
 
-* click filter ratio button, sit back, and wait
+* click filter ratio button, sit back, and wait.  This runs Source Extractor on the R and Halpha images and then calculates the ratio of Halpha flux/R flux.  It also makes a nice plot.
 * when you are finished, the Halpha image in the large frame will be replaced with the continuum-subtracted H-alpha image
 * it is now time to smell the roses - browse the continuum subtracted image and marvel at the fruits of your labor.
 * have I mentioned that Halpha is the single coolest emission line?
