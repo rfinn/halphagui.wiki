@@ -1,3 +1,4 @@
+![](https://github.com/rfinn/halphagui/blob/master/for_wiki/halphagui-screenshot.png)
 halphagui was developed to help streamline the analysis of Halpha narrow-band imaging data.  The software takes the coadded R and Halpha images, and then 
 * determines the filter ratio
 * creates a continuum subtracted image
