@@ -41,7 +41,7 @@ optional arguments:
 
 ```
 
-
+To run on the R-band image, type something like the following (your image name will be different).
 
 ```
 In [7]: %run ~/github/HalphaImaging/getzp.py --image R_final.fits --instrument h --filter R --nexptime                                                                           
@@ -84,9 +84,11 @@ This pop up two figures like these:
 
 ![figure 2 from getzp.py](https://github.com/rfinn/halphagui/blob/master/for_wiki/getzp-fig2.png)
 
-* calibrate ZP for Halpha image (not continuum subtracted)
+* calibrate ZP for H-alpha image (not continuum subtracted)
 
-
+```
+%run ~/github/HalphaImaging/getzp.py --image Ha_final.fits --instrument h --filter r --nexptime  
+```
 
 # Starting the gui
 more to come
