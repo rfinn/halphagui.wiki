@@ -2,9 +2,46 @@
 
 
 # Starting with Union coadds
-
 If you are starting with coadds from Becky, there are a few things we need to do to the images before starting the gui.
 * calibrate zeropoint of R-band image
+
+This uses a program called getzp.py.  The help file is
+
+```
+
+In [10]: %run ~/github/HalphaImaging/getzp.py --help                                                                                                                             
+usage: getzp.py [-h] [--image IMAGE] [--instrument INSTRUMENT]
+                [--filter FILTER] [--useri] [--nexptime] [--mag MAG]
+                [--naper NAPER] [--nsigma NSIGMA] [--d D]
+
+Run sextractor, get Pan-STARRS catalog, and then computer photometric ZP
+ 
+ from within ipython: 
+ %run ~/github/Virgo/programs/getzp.py --image pointing031-r.coadd.fits --instrument i 
+
+ then:
+ x,y = fitzp() 
+ 
+ The y intercept is -1*ZP. 
+ 
+ x and y data are returned in case you want to make additional plots.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --image IMAGE         Image for ZP calibration
+  --instrument INSTRUMENT
+                        HDI = h, KPNO mosaic = m, INT = i
+  --filter FILTER       filter (R or r; use r for Halpha)
+  --useri               Use r->R transformation as a function of r-i rather than the g-r relation.  g-r is the default.
+  --nexptime            set this flag if the image is in ADU rather than ADU/s.  Swarp produces images in ADU/s.
+  --mag MAG             select SE magnitude to use when solving for ZP.  0=MAG_APER,1=MAG_BEST,2=MAG_PETRO.  Default is MAG_APER 
+  --naper NAPER         select fixed aperture magnitude.  0=10pix,1=12pix,2=15pix,3=20pix,4=25pix,5=30pix.  Default is 5 (30 pixel diameter)
+  --nsigma NSIGMA       number of std to use in iterative rejection of ZP fitting.  default is 2.
+  --d D                 Locates path of default config files.  Default is ~/github/HalphaImaging/astromatic
+
+```
+
+
 
 ```
 In [7]: %run ~/github/HalphaImaging/getzp.py --image R_final.fits --instrument h --filter R --nexptime                                                                           
