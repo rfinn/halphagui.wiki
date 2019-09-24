@@ -91,6 +91,11 @@ This pop up two figures like these:
 %run ~/github/HalphaImaging/getzp.py --image Ha_final.fits --instrument h --filter r --nexptime  
 ```
 
+### Output of getzp.py
+* This will write a new image called 'n'+image_name that is the original image divided by the exposure time.
+  - in the case above, this produces nHa_final.fits and nR_final.fits
+* The image has the photometric zp in the header.
+* You can now load the 'n'+images (e.g. nHa_final.fits and nR_final.fits)  into halphagui.py - yay!
 # Starting the gui
 more to come
 
