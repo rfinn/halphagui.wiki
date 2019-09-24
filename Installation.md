@@ -1,4 +1,6 @@
-
+## Required Software
+* galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
+* source extractor (packages available for linux machines, and for mac through macports)
 
 ## Required Python Modules
 * numpy
@@ -61,14 +63,15 @@ rfinn@localhost:~/github$ apt-file search swrast_dri.so
 libgl1-mesa-dri: /usr/lib/x86_64-linux-gnu/dri/kms_swrast_dri.so
 libgl1-mesa-dri: /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
 ```
-These is installed on  my machine, but maybe it's in the wrong place?:
+These are installed on  my machine, but maybe it's in the wrong place?:
 
 ```
 rfinn@localhost:~/github$ sudo aptitude search libgl1-mesa-dri
 [sudo] password for rfinn: 
 i A libgl1-mesa-dri                                                                - free implementation of the OpenGL API -- DRI modules    
 ```
-
+Will look into this more later.  It doesn't seem to prevent the halphagui from running.
+### Older notes - skip these
 
 To get more details on the error message, I typed
 ```
@@ -96,8 +99,4 @@ rfinn@localhost:~/github$ locate swrast_dri.so
 
 To be continued...
 
-
-## Required Software
-* galfit
-* source extractor
 
