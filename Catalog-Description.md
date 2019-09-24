@@ -2,229 +2,239 @@ don't hold your breath while reading this list!
 
 | Column | Name | Unit | Description |
 ------|------|------|---------|
-| 0 | NSAID | None |  |
-| 1 | NSA_RA | deg |  |
-| 2 | NSA_DEC | deg |  |
-| 3 | GAL_RA | deg |  |
-| 4 | GAL_DEC | deg |  |
-| 5 | ELLIP_RA | deg |  |
-| 6 | ELLIP_DEC | deg |  |
-| 7 | HA_FLAG | None |  |
-| 8 | FILT_COR | None |  |
-| 9 | NSA_RMAG | None |  |
-| 10 | NSA_SERSIC_TH50 | arcsec |  |
-| 11 | NSA_SERSIC_N | None |  |
-| 12 | NSA_SERSIC_BA | None |  |
-| 13 | NSA_SERSIC_PHI | deg |  |
-| 14 | BBOX | None |  |
-| 15 | FILTER_RATIO | None |  |
-| 16 | GAL_XC | pix |  |
-| 17 | GAL_XC_ERR | pix |  |
-| 18 | GAL_YC | pix |  |
-| 19 | GAL_YC_ERR | pix |  |
-| 20 | GAL_MAG | mag |  |
-| 21 | GAL_MAG_ERR | mag |  |
-| 22 | GAL_RE | pix |  |
-| 23 | GAL_RE_ERR | pix |  |
-| 24 | GAL_N | None |  |
-| 25 | GAL_N_ERR | None |  |
-| 26 | GAL_BA | deg |  |
-| 27 | GAL_BA_ERR | deg |  |
-| 28 | GAL_PA | None |  |
-| 29 | GAL_PA_ERR | None |  |
-| 30 | GAL_SKY | None |  |
-| 31 | GAL_CHISQ | None |  |
-| 32 | GAL_2SERSIC | None |  |
-| 33 | GAL_2SERSIC_ERR | None |  |
-| 34 | GAL_2SERSIC_ERROR | None |  |
-| 35 | GAL_2SERSIC_CHISQ | None |  |
-| 36 | ELLIP_XCENTROID | pix |  |
-| 37 | ELLIP_YCENTROID | pix |  |
-| 38 | ELLIP_EPS | None |  |
-| 39 | ELLIP_THETA | deg |  |
-| 40 | ELLIP_GINI | None |  |
-| 41 | ELLIP_GINI2 | None |  |
-| 42 | ELLIP_AREA | None |  |
-| 43 | ELLIP_SUM | None |  |
-| 44 | ELLIP_ASYM | None |  |
-| 45 | ELLIP_ASYM_ERR | None |  |
-| 46 | ELLIP_ASYM2 | None |  |
-| 47 | ELLIP_ASYM2_ERR | None |  |
-| 48 | GAL_R24 | arcsec |  |
-| 49 | GAL_R24_ERR | arcsec |  |
-| 50 | GAL_R25 | arcsec |  |
-| 51 | GAL_R25_ERR | arcsec |  |
-| 52 | GAL_R26 | arcsec |  |
-| 53 | GAL_R26_ERR | arcsec |  |
-| 54 | GAL_R_F25 | arcsec |  |
-| 55 | GAL_R_F25_ERR | arcsec |  |
-| 56 | GAL_R24V | arcsec |  |
-| 57 | GAL_R24V_ERR | arcsec |  |
-| 58 | GAL_R25V | arcsec |  |
-| 59 | GAL_R25V_ERR | arcsec |  |
-| 60 | GAL_R_F50 | arcsec |  |
-| 61 | GAL_R_F50_ERR | arcsec |  |
-| 62 | GAL_R_F75 | arcsec |  |
-| 63 | GAL_R_F75_ERR | arcsec |  |
-| 64 | GAL_M24 | mag |  |
-| 65 | GAL_M24_ERR | mag |  |
-| 66 | GAL_M25 | mag |  |
-| 67 | GAL_M25_ERR | mag |  |
-| 68 | GAL_M26 | mag |  |
-| 69 | GAL_M26_ERR | mag |  |
-| 70 | GAL_F_30R24 | cm-2 erg s-1 |  |
-| 71 | GAL_F_30R24_ERR | cm-2 erg s-1 |  |
-| 72 | GAL_F_R24 | cm-2 erg s-1 |  |
-| 73 | GAL_F_R24_ERR | cm-2 erg s-1 |  |
-| 74 | GAL_C30 | None |  |
-| 75 | GAL_C30_ERR | None |  |
-| 76 | GAL_PETRO_R | arcsec |  |
-| 77 | GAL_PETRO_R_ERR | arcsec |  |
-| 78 | GAL_PETRO_FLUX | cm-2 erg s-1 |  |
-| 79 | GAL_PETRO_FLUX_ERR | cm-2 erg s-1 |  |
-| 80 | GAL_PETRO_R50 | arcsec |  |
-| 81 | GAL_PETRO_R50_ERR | arcsec |  |
-| 82 | GAL_PETRO_R90 | arcsec |  |
-| 83 | GAL_PETRO_R90_ERR | arcsec |  |
-| 84 | GAL_PETRO_CON | None |  |
-| 85 | GAL_PETRO_CON_ERR | None |  |
-| 86 | GAL_PETRO_MAG | mag |  |
-| 87 | GAL_PETRO_MAG_ERR | mag |  |
-| 88 | GAL_HR16 | arcsec |  |
-| 89 | GAL_HR16_ERR | arcsec |  |
-| 90 | GAL_HR17 | arcsec |  |
-| 91 | GAL_HR17_ERR | arcsec |  |
-| 92 | GAL_HR_F25 | arcsec |  |
-| 93 | GAL_HR_F25_ERR | arcsec |  |
-| 94 | GAL_HR_F50 | arcsec |  |
-| 95 | GAL_HR_F50_ERR | arcsec |  |
-| 96 | GAL_HR_F75 | arcsec |  |
-| 97 | GAL_HR_F75_ERR | arcsec |  |
-| 98 | GAL_HM16 | mag |  |
-| 99 | GAL_HM16_ERR | mag |  |
-| 100 | GAL_HM17 | mag |  |
-| 101 | GAL_HM17_ERR | mag |  |
-| 102 | GAL_HF_30R24 | cm-2 erg s-1 |  |
-| 103 | GAL_HF_30R24_ERR | cm-2 erg s-1 |  |
-| 104 | GAL_HF_R24 | cm-2 erg s-1 |  |
-| 105 | GAL_HF_R24_ERR | cm-2 erg s-1 |  |
-| 106 | GAL_HC30 | None |  |
-| 107 | GAL_HC30_ERR | None |  |
-| 108 | GAL_HR_F95R24 | arcsec |  |
-| 109 | GAL_HR_F95R24_ERR | arcsec |  |
-| 110 | GAL_HF_TOT | cm-2 erg s-1 |  |
-| 111 | GAL_HF_TOT_ERR | cm-2 erg s-1 |  |
-| 112 | GAL_HPETRO_R | arcsec |  |
-| 113 | GAL_HPETRO_R_ERR | arcsec |  |
-| 114 | GAL_HPETRO_FLUX | cm-2 erg s-1 |  |
-| 115 | GAL_HPETRO_FLUX_ERR | cm-2 erg s-1 |  |
-| 116 | GAL_HPETRO_R50 | arcsec |  |
-| 117 | GAL_HPETRO_R50_ERR | arcsec |  |
-| 118 | GAL_HPETRO_R90 | arcsec |  |
-| 119 | GAL_HPETRO_R90_ERR | arcsec |  |
-| 120 | GAL_HPETRO_CON | None |  |
-| 121 | GAL_HPETRO_CON_ERR | None |  |
-| 122 | GAL_HPETRO_MAG | mag |  |
-| 123 | GAL_HPETRO_MAG_ERR | mag |  |
-| 124 | GAL_LOG_SFR_HA | solMass yr-1 |  |
-| 125 | GAL_LOG_SFR_HA_ERR | solMass yr-1 |  |
-| 126 | GAL_SSFR_IN | None |  |
-| 127 | GAL_SSFR_IN_ERR | None |  |
-| 128 | GAL_SSFR_OUT | None |  |
-| 129 | GAL_SSFR_OUT_ERR | None |  |
-| 130 | R24 | arcsec |  |
-| 131 | R24_ERR | arcsec |  |
-| 132 | R25 | arcsec |  |
-| 133 | R25_ERR | arcsec |  |
-| 134 | R26 | arcsec |  |
-| 135 | R26_ERR | arcsec |  |
-| 136 | R_F25 | arcsec |  |
-| 137 | R_F25_ERR | arcsec |  |
-| 138 | R24V | arcsec |  |
-| 139 | R24V_ERR | arcsec |  |
-| 140 | R25V | arcsec |  |
-| 141 | R25V_ERR | arcsec |  |
-| 142 | R_F50 | arcsec |  |
-| 143 | R_F50_ERR | arcsec |  |
-| 144 | R_F75 | arcsec |  |
-| 145 | R_F75_ERR | arcsec |  |
-| 146 | M24 | mag |  |
-| 147 | M24_ERR | mag |  |
-| 148 | M25 | mag |  |
-| 149 | M25_ERR | mag |  |
-| 150 | M26 | mag |  |
-| 151 | M26_ERR | mag |  |
-| 152 | F_30R24 | cm-2 erg s-1 |  |
-| 153 | F_30R24_ERR | cm-2 erg s-1 |  |
-| 154 | F_R24 | cm-2 erg s-1 |  |
-| 155 | F_R24_ERR | cm-2 erg s-1 |  |
-| 156 | C30 | None |  |
-| 157 | C30_ERR | None |  |
-| 158 | PETRO_R | arcsec |  |
-| 159 | PETRO_R_ERR | arcsec |  |
-| 160 | PETRO_FLUX | cm-2 erg s-1 |  |
-| 161 | PETRO_FLUX_ERR | cm-2 erg s-1 |  |
-| 162 | PETRO_R50 | arcsec |  |
-| 163 | PETRO_R50_ERR | arcsec |  |
-| 164 | PETRO_R90 | arcsec |  |
-| 165 | PETRO_R90_ERR | arcsec |  |
-| 166 | PETRO_CON | None |  |
-| 167 | PETRO_CON_ERR | None |  |
-| 168 | PETRO_MAG | mag |  |
-| 169 | PETRO_MAG_ERR | mag |  |
-| 170 | HR16 | arcsec |  |
-| 171 | HR16_ERR | arcsec |  |
-| 172 | HR17 | arcsec |  |
-| 173 | HR17_ERR | arcsec |  |
-| 174 | HR_F25 | arcsec |  |
-| 175 | HR_F25_ERR | arcsec |  |
-| 176 | HR_F50 | arcsec |  |
-| 177 | HR_F50_ERR | arcsec |  |
-| 178 | HR_F75 | arcsec |  |
-| 179 | HR_F75_ERR | arcsec |  |
-| 180 | HM16 | mag |  |
-| 181 | HM16_ERR | mag |  |
-| 182 | HM17 | mag |  |
-| 183 | HM17_ERR | mag |  |
-| 184 | HF_30R24 | cm-2 erg s-1 |  |
-| 185 | HF_30R24_ERR | cm-2 erg s-1 |  |
-| 186 | HF_R24 | cm-2 erg s-1 |  |
-| 187 | HF_R24_ERR | cm-2 erg s-1 |  |
-| 188 | HC30 | None |  |
-| 189 | HC30_ERR | None |  |
-| 190 | HR_F95R24 | arcsec |  |
-| 191 | HR_F95R24_ERR | arcsec |  |
-| 192 | HF_TOT | cm-2 erg s-1 |  |
-| 193 | HF_TOT_ERR | cm-2 erg s-1 |  |
-| 194 | HPETRO_R | arcsec |  |
-| 195 | HPETRO_R_ERR | arcsec |  |
-| 196 | HPETRO_FLUX | cm-2 erg s-1 |  |
-| 197 | HPETRO_FLUX_ERR | cm-2 erg s-1 |  |
-| 198 | HPETRO_R50 | arcsec |  |
-| 199 | HPETRO_R50_ERR | arcsec |  |
-| 200 | HPETRO_R90 | arcsec |  |
-| 201 | HPETRO_R90_ERR | arcsec |  |
-| 202 | HPETRO_CON | None |  |
-| 203 | HPETRO_CON_ERR | None |  |
-| 204 | HPETRO_MAG | mag |  |
-| 205 | HPETRO_MAG_ERR | mag |  |
-| 206 | LOG_SFR_HA | solMass yr-1 |  |
-| 207 | LOG_SFR_HA_ERR | solMass yr-1 |  |
-| 208 | SSFR_IN | None |  |
-| 209 | SSFR_IN_ERR | None |  |
-| 210 | SSFR_OUT | None |  |
-| 211 | SSFR_OUT_ERR | None |  |
-| 212 | CONTSUB_FLAG | None |  |
-| 213 | MERGER_FLAG | None |  |
-| 214 | SCATLIGHT_FLAG | None |  |
-| 215 | ASYMR_FLAG | None |  |
-| 216 | ASYMHA_FLAG | None |  |
-| 217 | OVERSTAR_FLAG | None |  |
-| 218 | OVERGAL_FLAG | None |  |
-| 219 | PARTIAL_FLAG | None |  |
-| 220 | EDGEON_FLAG | None |  |
-| 221 | COMMENT | None |  |
+| 0 | ID | None |  |
+| 1 | REDSHIFT | None |  |
+| 2 | NSAID | None |  |
+| 3 | NSA_FLAG | None |  |
+| 4 | NSA_RA | deg |  |
+| 5 | NSA_DEC | deg |  |
+| 6 | AGCNUMBER | None |  |
+| 7 | AGC_FLAG | None |  |
+| 8 | AGC_RA | deg |  |
+| 9 | AGC_DEC | deg |  |
+| 10 | GAL_RA | deg |  |
+| 11 | GAL_DEC | deg |  |
+| 12 | ELLIP_RA | deg |  |
+| 13 | ELLIP_DEC | deg |  |
+| 14 | HA_FLAG | None |  |
+| 15 | FILT_COR | None |  |
+| 16 | NSA_RMAG | None |  |
+| 17 | SERSIC_TH50 | arcsec |  |
+| 18 | SERSIC_N | None |  |
+| 19 | SERSIC_BA | None |  |
+| 20 | SERSIC_PHI | deg |  |
+| 21 | ZDIST | None |  |
+| 22 | BBOX | None |  |
+| 23 | FILTER_RATIO | None |  |
+| 24 | GAL_XC | pix |  |
+| 25 | GAL_XC_ERR | pix |  |
+| 26 | GAL_YC | pix |  |
+| 27 | GAL_YC_ERR | pix |  |
+| 28 | GAL_MAG | mag |  |
+| 29 | GAL_MAG_ERR | mag |  |
+| 30 | GAL_RE | pix |  |
+| 31 | GAL_RE_ERR | pix |  |
+| 32 | GAL_N | None |  |
+| 33 | GAL_N_ERR | None |  |
+| 34 | GAL_BA | deg |  |
+| 35 | GAL_BA_ERR | deg |  |
+| 36 | GAL_PA | None |  |
+| 37 | GAL_PA_ERR | None |  |
+| 38 | GAL_SKY | None |  |
+| 39 | GAL_CHISQ | None |  |
+| 40 | GAL_2SERSIC | None |  |
+| 41 | GAL_2SERSIC_ERR | None |  |
+| 42 | GAL_2SERSIC_ERROR | None |  |
+| 43 | GAL_2SERSIC_CHISQ | None |  |
+| 44 | ELLIP_XCENTROID | pix |  |
+| 45 | ELLIP_YCENTROID | pix |  |
+| 46 | ELLIP_EPS | None |  |
+| 47 | ELLIP_THETA | deg |  |
+| 48 | ELLIP_GINI | None |  |
+| 49 | ELLIP_GINI2 | None |  |
+| 50 | ELLIP_AREA | None |  |
+| 51 | ELLIP_SUM | None |  |
+| 52 | ELLIP_ASYM | None |  |
+| 53 | ELLIP_ASYM_ERR | None |  |
+| 54 | ELLIP_ASYM2 | None |  |
+| 55 | ELLIP_ASYM2_ERR | None |  |
+| 56 | GAL_R24 | arcsec |  |
+| 57 | GAL_R24_ERR | arcsec |  |
+| 58 | GAL_R25 | arcsec |  |
+| 59 | GAL_R25_ERR | arcsec |  |
+| 60 | GAL_R26 | arcsec |  |
+| 61 | GAL_R26_ERR | arcsec |  |
+| 62 | GAL_R_F25 | arcsec |  |
+| 63 | GAL_R_F25_ERR | arcsec |  |
+| 64 | GAL_R24V | arcsec |  |
+| 65 | GAL_R24V_ERR | arcsec |  |
+| 66 | GAL_R25V | arcsec |  |
+| 67 | GAL_R25V_ERR | arcsec |  |
+| 68 | GAL_R_F50 | arcsec |  |
+| 69 | GAL_R_F50_ERR | arcsec |  |
+| 70 | GAL_R_F75 | arcsec |  |
+| 71 | GAL_R_F75_ERR | arcsec |  |
+| 72 | GAL_M24 | mag |  |
+| 73 | GAL_M24_ERR | mag |  |
+| 74 | GAL_M25 | mag |  |
+| 75 | GAL_M25_ERR | mag |  |
+| 76 | GAL_M26 | mag |  |
+| 77 | GAL_M26_ERR | mag |  |
+| 78 | GAL_F_30R24 | cm-2 erg s-1 |  |
+| 79 | GAL_F_30R24_ERR | cm-2 erg s-1 |  |
+| 80 | GAL_F_R24 | cm-2 erg s-1 |  |
+| 81 | GAL_F_R24_ERR | cm-2 erg s-1 |  |
+| 82 | GAL_C30 | None |  |
+| 83 | GAL_C30_ERR | None |  |
+| 84 | GAL_PETRO_R | arcsec |  |
+| 85 | GAL_PETRO_R_ERR | arcsec |  |
+| 86 | GAL_PETRO_FLUX | cm-2 erg s-1 |  |
+| 87 | GAL_PETRO_FLUX_ERR | cm-2 erg s-1 |  |
+| 88 | GAL_PETRO_R50 | arcsec |  |
+| 89 | GAL_PETRO_R50_ERR | arcsec |  |
+| 90 | GAL_PETRO_R90 | arcsec |  |
+| 91 | GAL_PETRO_R90_ERR | arcsec |  |
+| 92 | GAL_PETRO_CON | None |  |
+| 93 | GAL_PETRO_CON_ERR | None |  |
+| 94 | GAL_PETRO_MAG | mag |  |
+| 95 | GAL_PETRO_MAG_ERR | mag |  |
+| 96 | GAL_HR16 | arcsec |  |
+| 97 | GAL_HR16_ERR | arcsec |  |
+| 98 | GAL_HR17 | arcsec |  |
+| 99 | GAL_HR17_ERR | arcsec |  |
+| 100 | GAL_HR_F25 | arcsec |  |
+| 101 | GAL_HR_F25_ERR | arcsec |  |
+| 102 | GAL_HR_F50 | arcsec |  |
+| 103 | GAL_HR_F50_ERR | arcsec |  |
+| 104 | GAL_HR_F75 | arcsec |  |
+| 105 | GAL_HR_F75_ERR | arcsec |  |
+| 106 | GAL_HM16 | mag |  |
+| 107 | GAL_HM16_ERR | mag |  |
+| 108 | GAL_HM17 | mag |  |
+| 109 | GAL_HM17_ERR | mag |  |
+| 110 | GAL_HF_30R24 | cm-2 erg s-1 |  |
+| 111 | GAL_HF_30R24_ERR | cm-2 erg s-1 |  |
+| 112 | GAL_HF_R24 | cm-2 erg s-1 |  |
+| 113 | GAL_HF_R24_ERR | cm-2 erg s-1 |  |
+| 114 | GAL_HC30 | None |  |
+| 115 | GAL_HC30_ERR | None |  |
+| 116 | GAL_HR_F95R24 | arcsec |  |
+| 117 | GAL_HR_F95R24_ERR | arcsec |  |
+| 118 | GAL_HF_TOT | cm-2 erg s-1 |  |
+| 119 | GAL_HF_TOT_ERR | cm-2 erg s-1 |  |
+| 120 | GAL_HPETRO_R | arcsec |  |
+| 121 | GAL_HPETRO_R_ERR | arcsec |  |
+| 122 | GAL_HPETRO_FLUX | cm-2 erg s-1 |  |
+| 123 | GAL_HPETRO_FLUX_ERR | cm-2 erg s-1 |  |
+| 124 | GAL_HPETRO_R50 | arcsec |  |
+| 125 | GAL_HPETRO_R50_ERR | arcsec |  |
+| 126 | GAL_HPETRO_R90 | arcsec |  |
+| 127 | GAL_HPETRO_R90_ERR | arcsec |  |
+| 128 | GAL_HPETRO_CON | None |  |
+| 129 | GAL_HPETRO_CON_ERR | None |  |
+| 130 | GAL_HPETRO_MAG | mag |  |
+| 131 | GAL_HPETRO_MAG_ERR | mag |  |
+| 132 | GAL_LOG_SFR_HA | solMass yr-1 |  |
+| 133 | GAL_LOG_SFR_HA_ERR | solMass yr-1 |  |
+| 134 | GAL_SSFR_IN | None |  |
+| 135 | GAL_SSFR_IN_ERR | None |  |
+| 136 | GAL_SSFR_OUT | None |  |
+| 137 | GAL_SSFR_OUT_ERR | None |  |
+| 138 | R24 | arcsec |  |
+| 139 | R24_ERR | arcsec |  |
+| 140 | R25 | arcsec |  |
+| 141 | R25_ERR | arcsec |  |
+| 142 | R26 | arcsec |  |
+| 143 | R26_ERR | arcsec |  |
+| 144 | R_F25 | arcsec |  |
+| 145 | R_F25_ERR | arcsec |  |
+| 146 | R24V | arcsec |  |
+| 147 | R24V_ERR | arcsec |  |
+| 148 | R25V | arcsec |  |
+| 149 | R25V_ERR | arcsec |  |
+| 150 | R_F50 | arcsec |  |
+| 151 | R_F50_ERR | arcsec |  |
+| 152 | R_F75 | arcsec |  |
+| 153 | R_F75_ERR | arcsec |  |
+| 154 | M24 | mag |  |
+| 155 | M24_ERR | mag |  |
+| 156 | M25 | mag |  |
+| 157 | M25_ERR | mag |  |
+| 158 | M26 | mag |  |
+| 159 | M26_ERR | mag |  |
+| 160 | F_30R24 | cm-2 erg s-1 |  |
+| 161 | F_30R24_ERR | cm-2 erg s-1 |  |
+| 162 | F_R24 | cm-2 erg s-1 |  |
+| 163 | F_R24_ERR | cm-2 erg s-1 |  |
+| 164 | C30 | None |  |
+| 165 | C30_ERR | None |  |
+| 166 | PETRO_R | arcsec |  |
+| 167 | PETRO_R_ERR | arcsec |  |
+| 168 | PETRO_FLUX | cm-2 erg s-1 |  |
+| 169 | PETRO_FLUX_ERR | cm-2 erg s-1 |  |
+| 170 | PETRO_R50 | arcsec |  |
+| 171 | PETRO_R50_ERR | arcsec |  |
+| 172 | PETRO_R90 | arcsec |  |
+| 173 | PETRO_R90_ERR | arcsec |  |
+| 174 | PETRO_CON | None |  |
+| 175 | PETRO_CON_ERR | None |  |
+| 176 | PETRO_MAG | mag |  |
+| 177 | PETRO_MAG_ERR | mag |  |
+| 178 | HR16 | arcsec |  |
+| 179 | HR16_ERR | arcsec |  |
+| 180 | HR17 | arcsec |  |
+| 181 | HR17_ERR | arcsec |  |
+| 182 | HR_F25 | arcsec |  |
+| 183 | HR_F25_ERR | arcsec |  |
+| 184 | HR_F50 | arcsec |  |
+| 185 | HR_F50_ERR | arcsec |  |
+| 186 | HR_F75 | arcsec |  |
+| 187 | HR_F75_ERR | arcsec |  |
+| 188 | HM16 | mag |  |
+| 189 | HM16_ERR | mag |  |
+| 190 | HM17 | mag |  |
+| 191 | HM17_ERR | mag |  |
+| 192 | HF_30R24 | cm-2 erg s-1 |  |
+| 193 | HF_30R24_ERR | cm-2 erg s-1 |  |
+| 194 | HF_R24 | cm-2 erg s-1 |  |
+| 195 | HF_R24_ERR | cm-2 erg s-1 |  |
+| 196 | HC30 | None |  |
+| 197 | HC30_ERR | None |  |
+| 198 | HR_F95R24 | arcsec |  |
+| 199 | HR_F95R24_ERR | arcsec |  |
+| 200 | HF_TOT | cm-2 erg s-1 |  |
+| 201 | HF_TOT_ERR | cm-2 erg s-1 |  |
+| 202 | HPETRO_R | arcsec |  |
+| 203 | HPETRO_R_ERR | arcsec |  |
+| 204 | HPETRO_FLUX | cm-2 erg s-1 |  |
+| 205 | HPETRO_FLUX_ERR | cm-2 erg s-1 |  |
+| 206 | HPETRO_R50 | arcsec |  |
+| 207 | HPETRO_R50_ERR | arcsec |  |
+| 208 | HPETRO_R90 | arcsec |  |
+| 209 | HPETRO_R90_ERR | arcsec |  |
+| 210 | HPETRO_CON | None |  |
+| 211 | HPETRO_CON_ERR | None |  |
+| 212 | HPETRO_MAG | mag |  |
+| 213 | HPETRO_MAG_ERR | mag |  |
+| 214 | LOG_SFR_HA | solMass yr-1 |  |
+| 215 | LOG_SFR_HA_ERR | solMass yr-1 |  |
+| 216 | SSFR_IN | None |  |
+| 217 | SSFR_IN_ERR | None |  |
+| 218 | SSFR_OUT | None |  |
+| 219 | SSFR_OUT_ERR | None |  |
+| 220 | CONTSUB_FLAG | None |  |
+| 221 | MERGER_FLAG | None |  |
+| 222 | SCATLIGHT_FLAG | None |  |
+| 223 | ASYMR_FLAG | None |  |
+| 224 | ASYMHA_FLAG | None |  |
+| 225 | OVERSTAR_FLAG | None |  |
+| 226 | OVERGAL_FLAG | None |  |
+| 227 | PARTIAL_FLAG | None |  |
+| 228 | EDGEON_FLAG | None |  |
+| 229 | COMMENT | None |  |
 
+
+Yup, that's right, we are up to 230 columns!
 
 ### To generate skeleton table
 ```
