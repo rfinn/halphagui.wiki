@@ -86,8 +86,3 @@ This pop up two figures like these:
   - in the case above, this produces nHa_final.fits and nR_final.fits
 * The new images have the photometric zp in the header.
 * You can now load the 'n'+images (e.g. nHa_final.fits and nR_final.fits)  into halphagui.py - yay!
-# Starting the gui
-more to come
-
-video of session start to finish
-
