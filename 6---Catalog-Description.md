@@ -1,4 +1,16 @@
-don't hold your breath while reading this list!
+# Output Catalog and Restarting
+The program will save a file that is named according to the prefix you chose, the username of your account, and the date.  For example:
+```
+NRGs27-data-rfinn-2019-Sep-24.fits
+```
+If you restart the program (on the same date for now), halphamain.py will read in this file, and you continue working on galaxies.
+
+If the file doesn't exist in the working directory, halphamain.py will create a new file, and you can start populating the rows as you analyze each galaxy.
+
+# Contents of Output Fits File
+The output catalog contains quite a large amount of information on each galaxy.  I'm sure we will pare down this list eventually...  The current columns are listed below.
+
+WARNING: don't hold your breath while reading this list!
 
 | Column | Name | Unit | Description |
 ------|------|------|---------|
