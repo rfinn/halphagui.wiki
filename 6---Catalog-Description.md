@@ -3,7 +3,7 @@ The program will save a file that is named according to the prefix you chose, th
 ```
 NRGs27-data-rfinn-2019-Sep-24.fits
 ```
-If you restart the program (on the same date for now), halphamain.py will read in this file, and you continue working on galaxies.
+If you restart the program (on the same date for now), halphamain.py will read in this file, and you can continue working on galaxies.
 
 If the file doesn't exist in the working directory, halphamain.py will create a new file, and you can start populating the rows as you analyze each galaxy.
 
