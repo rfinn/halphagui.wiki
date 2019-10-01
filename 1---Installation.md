@@ -76,7 +76,22 @@ rfinn@localhost:~/github$ sudo aptitude search libgl1-mesa-dri
 i A libgl1-mesa-dri                                                                - free implementation of the OpenGL API -- DRI modules    
 ```
 Will look into this more later.  It doesn't seem to prevent the halphagui from running.
-### Older notes - skip these
+
+**SOLUTION**
+- start python
+- generate a plot with matplotlib
+- show plot
+
+then magically, ginga started to work!!!
+
+## Scamp ##
+- anaconda3 libraries were not found by scamp.
+- made a symbolic link
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
+
+
+## Older notes - skip these
 
 To get more details on the error message, I typed
 ```
@@ -101,16 +116,3 @@ rfinn@localhost:~/github$ locate swrast_dri.so
 /usr/lib/x86_64-linux-gnu/dri/kms_swrast_dri.so
 /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
 ```
-
-**SOLUTION**
-- start python
-- generate a plot with matplotlib
-- show plot
-
-then magically, ginga started to work!!!
-
-## Scamp ##
-- anaconda3 libraries were not found by scamp.
-- made a symbolic link
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
