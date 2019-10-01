@@ -1,5 +1,5 @@
 
-# Notes #
+## Notes ##
 
 * For getting parameters that drawing objects take:
   * /Users/rfinn/anaconda3/lib/python3.7/site-packages/ginga/canvas/types/basic.py
