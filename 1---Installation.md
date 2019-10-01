@@ -102,6 +102,15 @@ rfinn@localhost:~/github$ locate swrast_dri.so
 /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
 ```
 
-To be continued...
+**SOLUTION**
+- start python
+- generate a plot with matplotlib
+- show plot
 
+then magically, ginga started to work!!!
 
+## Scamp ##
+- anaconda3 libraries were not found by scamp.
+- made a symbolic link
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
