@@ -1,7 +1,3 @@
-## Other software ##
-* Source Extractor
-
-
 
 # Notes #
 
