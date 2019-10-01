@@ -1,9 +1,6 @@
 ## Other software ##
 * Source Extractor
 
-My goal is to create a gui interface that will handle the analysis process from making cutouts through surface photometry and radial profiles.  I haven't made a gui before, so this is going to be a learning experience.
-
-My thought is to use qt designer to make the layout, and then to use ginga to handle the image display.  Sounds easy enough, right?  So far, not so much.  Here are some questions I have.
 
 
 # Notes #
