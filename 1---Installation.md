@@ -16,6 +16,8 @@ halpagui currently relies on
 * pyqt5 - need very recent version of this
 * datetime
 * ginga
+* statmorph
+
 
 ### photutils
 I ran into errors when installing with pip, so instead I did:
@@ -29,6 +31,12 @@ And was able to successfully run these tests:
 >>> photutils.test()
 ```
 For more details, see https://photutils.readthedocs.io/en/stable/install.html
+
+### statmorph installation
+
+```
+conda install -c conda-forge statmorph
+```
 ### Ginga installation
 
 see here https://ginga.readthedocs.io/en/stable/install.html
@@ -90,9 +98,6 @@ then magically, ginga started to work!!!
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
-## statmorph ##
-
-conda install -c conda-forge statmorph
 
 ## Older notes - skip these
 
