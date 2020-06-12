@@ -3,6 +3,9 @@ halpagui currently relies on
 * NASA-Sloan Atlas
 * Arecibo Galaxy Catalog
 
+OR
+* Virgo Filament catalog
+
 ## Required Software
 * galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
 * source extractor (packages available for linux machines, and for mac through macports)
