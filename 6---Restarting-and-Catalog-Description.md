@@ -278,10 +278,14 @@ WARNING: don't hold your breath while reading this list!
 
 Yup, that's right, we are up to 260 columns!
 
-### To generate skeleton table
+### To generate HTML table for this page
 ```
+infile = '/home/rfinn/research/Virgo/gui-test2/test1-data-rfinn-2020-Jun-19.fits'
+tab = Table.read(infile)
+for i,c in enumerate(tab.columns): 
+    print('|',i,'|',tab.columns[i].name,'|',tab.columns[i].unit,'|',tab.columns[i].description,'  |')
+    if i%20 == 0:
+        time.sleep(.5)
 
-infile = 'NRGs27-data-rfinn-2019-Sep-23.fits'
-tab = fits.getdata(infile)
-for i,c in enumerate(tab.columns): print('|',i,'|',tab.columns[i].name,'|',tab.columns[i].unit,'|  |')
 ```
+the sleep command is there to avoid an io error that arises from sending too many print commands.
