@@ -15,6 +15,7 @@ WARNING: don't hold your breath while reading this list!
 | Column | Name | Unit | Description |
 ------|------|------|---------|
 | 0 | ID | None |  |
+| 
 | 1 | REDSHIFT | None |  |
 | 2 | NSAID | None |  |
 | 3 | NSA_FLAG | None |  |
