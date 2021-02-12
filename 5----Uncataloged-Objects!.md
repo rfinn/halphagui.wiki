@@ -1,8 +1,8 @@
 
-- We see some galaxies with H-alpha emission that are not in the AGC or NSA catalogs.
+- We see some galaxies with H-alpha emission that are not in the AGC or NSA catalogs or Virgo Filament catalog.
 We want to keep track of these. 
 
-- The goal would be to add them to AGC and then redo analysis for field with these included.  
+- The goal would be to add them to AGC/VF catalog and then redo analysis for field with these included.  
 
 - After you have selected the galaxies in the field of view, you should scan the H-alpha image for any additional extended or point sources that show narrow-band emission.
 
