@@ -3,7 +3,7 @@ Coming soon (I promise!) - video of session start to finish
 # Starting the gui
 
 ```
-python ~/github/halphagui/testing/halphamain.py 0
+python ~/github/halphagui/halphamain.py 0
 ```
 * the zero means we are NOT in testing mode.
 * if this is set to 1, then halphamain will try to load a bunch of files that it probably won't be able to find.
