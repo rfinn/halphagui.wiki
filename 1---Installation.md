@@ -60,6 +60,12 @@ conda install -c conda-forge astromatic-source-extractor
 sudo /usr/local/anaconda3/bin/pip install pyqt5
 ```
 
+or if anaconda is installed in your home directory
+
+``` 
+pip install pyqt5
+```
+
 then explicitly tell ginga to use pyqt5
 ```
 export QT_API=pyqt5
