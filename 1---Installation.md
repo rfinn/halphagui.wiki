@@ -48,6 +48,12 @@ see here https://ginga.readthedocs.io/en/stable/install.html
 conda install ginga -c conda-forge
 
 ```
+
+### source extractor installation
+
+```
+conda install -c conda-forge astromatic-source-extractor 
+```
 ### Update pyqt to latest version
 
 ``` 
