@@ -18,6 +18,8 @@ From the directory where you want the psf images (e.g. /mnt/qnap_home/rfinn/Halp
 python ~/github/halphagui/batch_buildpsf.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-HDI/
 ```
 
+This will create the psf images and plots in the current directory.
+
 # Build webpage for coadds
 
 
