@@ -71,7 +71,7 @@ python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC584
 
 ```
 
-Then let is fly.
+Then let it fly.
 
 # Get cutouts for all galaxies
 ```
