@@ -42,6 +42,36 @@ Run from /home/rfinn/research/Virgo/html-dev/coadds
 ```
 # Run gui in auto mode
 
+```
+usage: batch_gui.py [-h] [--coaddir COADDIR] [--hdi] [--mosaic]
+
+run the halpha gui in automatic mode. Run this from the directory where you
+want the output data stored. For example: /home/rfinn/research/Virgo/gui-
+output-NGC5846/
+
+optional arguments:
+  -h, --help         show this help message and exit
+  --coaddir COADDIR  directory for coadds. Default is
+                     /home/rfinn/data/reduced/virgo-coadds/feb2019-int/
+  --hdi              set this for HDI data. it will grab the filenames
+                     according to the HDI naming convention for the coadded
+                     images.
+  --mosaic           set this for Mosaic data. it will grab the filenames
+                     according to Becky's naming convention for the coadded
+                     images.
+
+```
+Becky's images don't have associated weight files.  Will need to update the gui to handle the case where a weight file is not found.  Nevermind - halphamain.py already accounts for this.
+
+EXAMPLE:
+
+from ~/research/Virgo/gui-output-NGC5846/ directory, I ran:
+```
+python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC5846/ --mosaic
+
+```
+
+Then let is fly.
 
 # Get cutouts for all galaxies
 ```
