@@ -32,6 +32,11 @@ python ~/github/Virgo/programs/build_web_coadds.py
 
 
 # Create index page
+
+This code will look in ~/research/Virgo/html-dev/coadds/ and grab all the folder names.  It then makes the index.html file.
+
+Run from /home/rfinn/research/Virgo/html-dev/coadds
+
 ```
 /home/rfinn/github/Virgo/programs/build_coadd_index.py
 ```
