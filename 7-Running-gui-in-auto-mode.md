@@ -74,8 +74,10 @@ python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC584
 Then let it fly.
 
 # Get cutouts for all galaxies
+
+In cutouts subdirectory (e.g./home/rfinn/research/Virgo/gui-output-NGC5846/cutouts), run
 ```
-python 
+python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
 ```
 
 # Build webpage for cutouts
