@@ -98,7 +98,7 @@ Data are on laptop in
 
 ## Solve for photometric zeropoint
 
-Created a script to run getzp.py on all of the coadds
+Created a script to run getzp.py on all of the coadds.  Note the coadds from Becky are not normalized by exposure time, so I needed to set the --nexptime flag.
 
 ``` 
 python ~/github/HalphaImaging/python3/ngc5846_batch_getzp.py
@@ -112,4 +112,6 @@ Some signs of illumination issues in the 4 corners, but not correcting for this 
 python ~/github/halphagui/batch_buildpsf.py --coaddir /home/rfinn/data/reduced/NGC5846/ --ngc
 ```
 
-## Run gui in batch mode
+## Run gui
+
+continue on to the page that describes [Run gui in auto mode](https://github.com/rfinn/halphagui/wiki/7-Running-gui-in-auto-mode).
