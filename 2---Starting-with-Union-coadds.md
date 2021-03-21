@@ -86,3 +86,30 @@ This pop up two figures like these:
   - in the case above, this produces nHa_final.fits and nR_final.fits
 * The new images have the photometric zp in the header.
 * You can now load the 'n'+images (e.g. nHa_final.fits and nR_final.fits)  into halphagui.py - yay!
+
+
+# Becky's MOSAIC Images of NGC5846
+
+Data are on laptop in 
+
+```
+/home/rfinn/data/reduced/NGC5846
+```
+
+## Solve for photometric zeropoint
+
+Created a script to run getzp.py on all of the coadds
+
+``` 
+python ~/github/HalphaImaging/python3/ngc5846_batch_getzp.py
+```
+
+Some signs of illumination issues in the 4 corners, but not correcting for this because the correction makes it worse.  Should review this with Becky.
+
+## Get PSF Images
+
+```
+python ~/github/halphagui/batch_buildpsf.py --coaddir /home/rfinn/data/reduced/NGC5846/ --ngc
+```
+
+## Run gui in batch mode
