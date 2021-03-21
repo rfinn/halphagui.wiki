@@ -22,13 +22,36 @@ This will create the psf images and plots in the current directory.
 
 # Build webpage for coadds
 
+This program has the paths to the relevant files coded in, and I have cases for running this on my laptop vs the virgo vms, and for HDI, INT, and Becky's NGC data.  You need to set these flags in the program before running.  I should try to make this more general, especially if we are going to run all of the group data through this...
 
+The directory with the coadds and the output directory for the html are specified, so it doesn't matter which directory you run this code from.
+
+```
+python ~/github/Virgo/programs/build_web_coadds.py
+```
+
+
+# Create index page
+```
+/home/rfinn/github/Virgo/programs/build_coadd_index.py
+```
 # Run gui in auto mode
 
 
 # Get cutouts for all galaxies
+```
+python 
+```
 
 # Build webpage for cutouts
 
+```
+python ~/github/Virgo/programs/build_web_cutouts.py
+```
 # Build index page for cutouts
 
+```
+python /home/rfinn/github/Virgo/programs/build_index_cutouts.py
+```
+
+# Sync webpages to live website
