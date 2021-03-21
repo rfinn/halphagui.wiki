@@ -84,20 +84,36 @@ Then let it fly.
 
 # Get cutouts for all galaxies
 
-In cutouts subdirectory (e.g./home/rfinn/research/Virgo/gui-output-NGC5846/cutouts), run
+In cutouts subdirectory (e.g. /home/rfinn/research/Virgo/gui-output-NGC5846/cutouts), run
 ```
 python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
 ```
 
 # Build webpage for cutouts
+In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  The program gets the Previous and Next images from the list of subdirectories.  So after running generate_all_cutout_plots.py, move the cutouts to ~/research/Virgo/all-cutouts-20210309/
 
+```
+cd /home/rfinn/research/Virgo/gui-output-NGC5846/cutouts
+mv * ~/research/Virgo/all-cutouts-20210309/
+```
+Then move to the cutout directory to  build the webpages:
+```
+cd ~/research/Virgo/all-cutouts-20210309/
+```
+and run the code to build the webpage for each cutout:
 ```
 python ~/github/Virgo/programs/build_web_cutouts.py
 ```
 # Build index page for cutouts
 
+In the same directory, run:
 ```
 python /home/rfinn/github/Virgo/programs/build_index_cutouts.py
 ```
 
 # Sync webpages to live website
+
+```
+cd ~/research/Virgo/html-dev/
+
+```
