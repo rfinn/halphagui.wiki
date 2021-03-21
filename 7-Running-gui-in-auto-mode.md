@@ -40,6 +40,13 @@ Run from /home/rfinn/research/Virgo/html-dev/coadds
 ```
 /home/rfinn/github/Virgo/programs/build_coadd_index.py
 ```
+
+# Make sure coadded images are the same size
+
+NGC5846 pointing 7 images are different sizes.  Need to align them.
+```
+python ~/github/HalphaImaging/python3/INT_align_images.py --image1 nNGC5846_07Ha.fits --image2 nNGC5846_07R.fits
+```
 # Run gui in auto mode
 
 ```
@@ -72,6 +79,8 @@ python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC584
 ```
 
 Then let it fly.
+
+
 
 # Get cutouts for all galaxies
 
