@@ -25,6 +25,11 @@ To start the program:
 python ~/github/halphagui/maskwrapper.py --image VFID2762-NGC3788-v19p088-R.fits --haimage VFID2762-NGC3788-v19p088-CS.fits
 ```
 
+The following screen should appear:
+
+![maskwrapper window](https://github.com/rfinn/halphagui/blob/master/for_wiki/maskwrapper1.png)
+
+
 ## Help menu
 
 To access the help menu, click the help button or type 'h'.  The following text will print out in the terminal window.
