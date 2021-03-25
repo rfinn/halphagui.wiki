@@ -1,6 +1,26 @@
+## Running the program
 maskwrapper.py can be run as a standalone program, rather than as part of the gui.
 
+```
+usage: maskwrapper.py [-h] [--image IMAGE] [--haimage HAIMAGE]
+                      [--sepath SEPATH] [--config CONFIG]
 
+Run gui for making an mask
+
+optional arguments:
+  -h, --help         show this help message and exit
+  --image IMAGE      r-band image
+  --haimage HAIMAGE  this is typically the continuum-subtracted Halpha image.
+                     If no image is provided, the middle panel is left blank.
+  --sepath SEPATH    path to source extractor config files (e.g.
+                     ~/github/HalphaImaging/astromatic/ - this is default if
+                     no path is given.)
+  --config CONFIG    source extractor config file. default is
+                     default.sex.HDI.mask
+
+```
+
+To start the program:
 ```
 python ~/github/halphagui/maskwrapper.py --image VFID2762-NGC3788-v19p088-R.fits --haimage VFID2762-NGC3788-v19p088-CS.fits
 ```
