@@ -15,4 +15,7 @@ The user can then step through each galaxy to
 * fit radial profiles and measure assorted isophotal quantities
 * save measurements in a fits table
 
+## Video Tutorials
+[![Youtube Playlist](https://youtu.be/rtT2mFvqZbo/0.jpg)](https://youtu.be/rtT2mFvqZbo)
+
 
