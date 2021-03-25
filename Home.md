@@ -16,6 +16,6 @@ The user can then step through each galaxy to
 * save measurements in a fits table
 
 ## Video Tutorials
-[![Youtube Playlist](https://youtu.be/rtT2mFvqZbo/0.jpg)](https://youtu.be/rtT2mFvqZbo)
+[![Youtube Playlist](https://img.youtube.com/vi/rtT2mFvqZbo/0.jpg)](https://www.youtube.com/watch?v=rtT2mFvqZbo)
 
 
