@@ -58,6 +58,8 @@ you adjust the contrast by clicking on the image, then type space+s.  you can th
 
 if you type a after clicking in the image window, you can reset the auto display parameters.
 
+![adjusting contrast](https://github.com/rfinn/halphagui/blob/master/for_wiki/maskwrapper2.png)
+
 ## Adjusting the Size of the Masked Regions
 
 there is a menu box to enter box size for when you add a mask.  this also adjusts the radius of the circle.  The default size is 7.  This is the length/width of the box, and the radius of the circle.
