@@ -100,17 +100,29 @@ optional arguments:
                      images.
   --mosaic           set this for Mosaic data. it will grab the filenames
                      according to Becky's naming convention for the coadded
-                     images.
+                     images. 
+  --bok              set this for Bok 90prime data. it will grab the filenames
+                     according to naming convention for the 90Prime images.
+
+
 
 ```
 Becky's images don't have associated weight files.  Will need to update the gui to handle the case where a weight file is not found.  Nevermind - halphamain.py already accounts for this.
 
-EXAMPLE:
+EXAMPLE 1:
 
-from ~/research/Virgo/gui-output-NGC5846/ directory, I ran:
+Running on NGC5846 mosaic data from Becky.  On my laptop, from ~/research/Virgo/gui-output-NGC5846/ directory, I ran:
 ```
 python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC5846/ --mosaic
 
+```
+
+EXAMPLE 2:
+
+running on 90prime data on the virgo vms
+
+```
+python ~/github/halphagui/batch_gui.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --bok
 ```
 
 Then let it fly.
