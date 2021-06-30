@@ -85,7 +85,8 @@ python ~/github/HalphaImaging/python3/INT_align_images.py --image1 nNGC5846_07Ha
 # Run gui in auto mode
 
 ```
-usage: batch_gui.py [-h] [--coaddir COADDIR] [--hdi] [--mosaic]
+usage: batch_gui.py [-h] [--coaddir COADDIR] [--hdi] [--mosaic] [--bok]
+                    [--psfdir PSFDIR]
 
 run the halpha gui in automatic mode. Run this from the directory where you
 want the output data stored. For example: /home/rfinn/research/Virgo/gui-
@@ -100,11 +101,13 @@ optional arguments:
                      images.
   --mosaic           set this for Mosaic data. it will grab the filenames
                      according to Becky's naming convention for the coadded
-                     images. 
+                     images.
   --bok              set this for Bok 90prime data. it will grab the filenames
                      according to naming convention for the 90Prime images.
-
-
+  --psfdir PSFDIR    directory containing PSF images. Default is
+                     /home/rfinn/data/reduced/psf-images/, which is for
+                     laptop. When running on virgo vms, set to
+                     /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/
 
 ```
 Becky's images don't have associated weight files.  Will need to update the gui to handle the case where a weight file is not found.  Nevermind - halphamain.py already accounts for this.
@@ -122,7 +125,7 @@ EXAMPLE 2:
 running on 90prime data on the virgo vms
 
 ```
-python ~/github/halphagui/batch_gui.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --bok
+python ~/github/halphagui/batch_gui.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --bok --psfdir /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/
 ```
 
 Then let it fly.
