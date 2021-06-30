@@ -10,6 +10,35 @@ I have all of the HDI data in
 
 This is all the data from 2017, 2018 and 2020 - 31 pointings in total.  There is one additional pointing that is made from the combination of pointings 12 and 13 in the 2017 data.
 
+# INT data
+
+# BOK data
+
+We had two runs at the Bok 2.3m in March and April of 2021.  The images were reduced by F. Valdes using the noao pipeline, and I then wrote <a href="https://github.com/rfinn/HalphaImaging/blob/master/python3/BOK_run_swarp.py">a program to coadd the images.</a> 
+
+The individual images are in
+
+```
+/mnt/qnap_home/rfinn/Halpha/Bok/
+```
+
+This is the directory where I build the coadds by calling (as the last step):
+```
+ python ~/github/HalphaImaging/python3/BOK_run_swarp.py --filestring ksb --swarp
+```
+
+The images are named
+```
+VF-20210414-BOK-VFID0422-Ha4.fits  
+VF-20210414-BOK-VFID0422-Ha4.weight.fits  
+VF-20210414-BOK-VFID0422-r.fits  
+VF-20210414-BOK-VFID0422-r.weight.fits
+```
+I then copy the mosaics to 
+```
+/mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/
+```
+
 # Build PSF images for all coadds at once
 
 From the directory where you want the psf images (e.g. /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/), run
@@ -19,6 +48,12 @@ python ~/github/halphagui/batch_buildpsf.py --coaddir /mnt/qnap_home/rfinn/Halph
 ```
 
 This will create the psf images and plots in the current directory.
+
+
+For the Bok images, the command is
+```
+python ~/github/halphagui/batch_buildpsf.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --int
+```
 
 # Build webpage for coadds
 
