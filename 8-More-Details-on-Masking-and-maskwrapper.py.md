@@ -39,7 +39,7 @@ To access the help menu, click the help button or type 'h'.  The following text 
 
 ```
 Click on mask or r/ha image, then enter:
- 	 r to remove object in mask at the cursor position;
+ 	 r = remove object in mask at the cursor position;
  	 c = add CIRCULAR mask at cursor position;
  	 b = add BOX mask at cursor position;
  	 g = grow the size of the current masks;
@@ -52,7 +52,10 @@ Display shortcuts (click on image to adjust):
  	 `       = zoom to fit
  	 space+s = enable contrast adjustment, click+drag, scroll wheel
  	 space   = exit contrast adjustment
- 	 a       = automatically set contrastClick Red X to close window
+ 	 a       = automatically set contrast
+
+Click Red X to close window
+
 ```
 
 ## Adjusting the Display Contrast
