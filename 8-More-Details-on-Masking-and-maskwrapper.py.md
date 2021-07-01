@@ -3,7 +3,7 @@ maskwrapper.py can be run as a standalone program, rather than as part of the gu
 
 ```
 usage: maskwrapper.py [-h] [--image IMAGE] [--haimage HAIMAGE]
-                      [--sepath SEPATH] [--config CONFIG]
+                      [--sepath SEPATH] [--config CONFIG] [--auto]
 
 Run gui for making an mask
 
@@ -17,6 +17,9 @@ optional arguments:
                      no path is given.)
   --config CONFIG    source extractor config file. default is
                      default.sex.HDI.mask
+  --auto             set this to run the masking software automatically. the
+                     default is false, meaning that the gui window will open
+                     for interactive use.
 
 ```
 
