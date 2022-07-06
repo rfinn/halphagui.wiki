@@ -27,6 +27,8 @@ To start the program:
 ```
 python ~/github/halphagui/maskwrapper.py --image VFID2762-NGC3788-v19p088-R.fits --haimage VFID2762-NGC3788-v19p088-CS.fits
 ```
+If you are running on one image only, you can give the same image name for the --image and --haimage fields.
+
 
 The following screen should appear:
 
