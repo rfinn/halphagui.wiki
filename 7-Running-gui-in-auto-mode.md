@@ -164,6 +164,6 @@ python /home/rfinn/github/Virgo/programs/build_index_cutouts.py
 # Sync webpages to live website
 
 ```
-cd ~/research/Virgo/html-dev/
+cd ~/research/Virgo-dev/html-dev/
 
 ```
