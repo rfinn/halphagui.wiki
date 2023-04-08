@@ -144,7 +144,7 @@ In order for the webpage to have the right images in the **Next** and **Previous
 
 ```
 cd /home/rfinn/research/Virgo/gui-output-NGC5846/cutouts
-mv * ~/research/Virgo/all-cutouts-20210309/
+mv * ~/research/virgo-cutouts/all-cutouts-20210309/
 ```
 Then move to the cutout directory to  build the webpages:
 ```
