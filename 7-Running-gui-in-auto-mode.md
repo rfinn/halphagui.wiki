@@ -42,18 +42,18 @@ and change `nVF` to `VF`.
 
 # Build PSF images for all coadds at once
 
-From the directory where you want the psf images (e.g. /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/), run
+From the directory where you want the psf images (e.g. /media/rfinn/hdata/psf-images/), run
 
 ```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-HDI/
+python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/BOK2021pipeline/
 ```
 
 This will create the psf images and plots in the current directory.
 
 
-For the Bok images, the command is
+For the BOK images, the command is
 ```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --int
+python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/BOK2021pipeline/ --int
 ```
 
 # Build webpage for coadds
