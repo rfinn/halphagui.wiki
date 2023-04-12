@@ -19,25 +19,26 @@ We had two runs at the Bok 2.3m in March and April of 2021.  The images were red
 The individual images are in
 
 ```
-/mnt/qnap_home/rfinn/Halpha/Bok/
+/media/rfinn/hdata/BOK2021pipeline/rawimages/
 ```
 
 This is the directory where I build the coadds by calling (as the last step):
 ```
- python ~/github/HalphaImaging/python3/BOK_run_swarp.py --filestring ksb --swarp
+ python ~/github/HalphaImaging/python3/BOK_run_swarp.py --filestring ksb --swarp --getzp --normbyexptime
 ```
 
 The images are named
 ```
-VF-20210414-BOK-VFID0422-Ha4.fits  
+nVF-20210414-BOK-VFID0422-Ha4.fits  
 VF-20210414-BOK-VFID0422-Ha4.weight.fits  
-VF-20210414-BOK-VFID0422-r.fits  
+nVF-20210414-BOK-VFID0422-r.fits  
 VF-20210414-BOK-VFID0422-r.weight.fits
 ```
 I then copy the mosaics to 
 ```
-/mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/
+/media/rfinn/hata/coadds/BOK2021pipeline/
 ```
+and change `nVF` to `VF`.
 
 # Build PSF images for all coadds at once
 
