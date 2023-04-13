@@ -1,4 +1,6 @@
 The gui can be run in auto mode to generate a first-pass of the analysis.  The results can be inspected, and then galaxies that require more interaction can be run again in interactive mode.
+# Need to rerun halphagui with v2 catalogs
+Everything so far has used the v1 catalogs.
 
 # HDI data
 
