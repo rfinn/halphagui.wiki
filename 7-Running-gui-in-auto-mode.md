@@ -54,7 +54,7 @@ This will create the psf images and plots in the current directory.
 
 For the BOK images, the command is
 ```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/BOK2021pipeline/ --int
+python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/virgo-coadds-int-2022/ --int
 ```
 
 
