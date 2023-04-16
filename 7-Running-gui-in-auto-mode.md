@@ -136,6 +136,13 @@ running on 90prime data on the virgo vms
 python ~/github/halphagui/batch_gui.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --bok --psfdir /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/
 ```
 
+EXAMPLE 3:
+
+running on INT 20222 data on the virgo laptop
+
+```
+python ~/github/halphagui/batch_gui.py --coaddir /media/rfinn/hdata/coadds/virgo-coadds-INT-2022/  --psfdir /media/rfinn/hdata/psf-images/
+```
 Then let it fly.
 
 
