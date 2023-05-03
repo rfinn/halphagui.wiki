@@ -17,6 +17,13 @@ python ~/github/halphagui/halphamain.py 0
   * the AGC catalog path
 * select the Halpha filter - if you don't know the filter, you should be able to find it in the Halpha image header or the observing log.
 
+## Example - running on my laptop
+
+```
+python ~/github/halphagui/halphamain.py --virgo --rimage /media/rfinn/hdata/coadds/BOK2021pipeline/VF-20210418-BOK-VFID6406-r.fits --haimage /media/rfinn/hdata/coadds/BOK2021pipeline/VF-20210418-BOK-VFID6406-Ha4.fits --prefix BOK-VFID6406 --psfdir /media/rfinn/hdata/psf-images/ --tabledir /home/rfinn/research/Virgo/tables-north/v2/ 
+
+```
+
 # Determine Filter Ratio
 
 * click filter ratio button, sit back, and wait.  This runs Source Extractor on the R and Halpha images and then calculates the ratio of Halpha flux/R flux.  It also makes a nice plot.
