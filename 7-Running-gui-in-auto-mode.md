@@ -153,6 +153,14 @@ In cutouts subdirectory (e.g. /home/rfinn/research/Virgo/gui-output-NGC5846/cuto
 ```
 python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
 ```
+On draco
+```
+```
+conda activate virgo
+python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
+```
+```
+NOTE: This is pretty slow.  I rewrote on 2023-06-27 to using mp but haven't tested it yet.
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  The program gets the Previous and Next images from the list of subdirectories.  So after running generate_all_cutout_plots.py, move the cutouts to ~/research/Virgo/all-cutouts-20210309/
