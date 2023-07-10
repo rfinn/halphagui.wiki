@@ -127,28 +127,3 @@ then magically, ginga started to work!!!
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
 
-## Older notes - skip these
-
-To get more details on the error message, I typed
-```
-export QT_DEBUG_PLUGINS=1
-```
-
-here is another test:
-```
-rfinn@localhost:~/github$ LIBGL_DEBUG=verbose glxinfo|grep renderer
-libGL: OpenDriver: trying /usr/lib/x86_64-linux-gnu/dri/tls/swrast_dri.so
-libGL: OpenDriver: trying /usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
-libGL: Can't open configuration file /home/rfinn/.drirc: No such file or directory.
-libGL: Can't open configuration file /home/rfinn/.drirc: No such file or directory.
-libGL error: No matching fbConfigs or visuals found
-libGL error: failed to load driver: swrast
-X Error of failed request:  GLXBadContext
-  Major opcode of failed request:  149 (GLX)
-  Minor opcode of failed request:  6 (X_GLXIsDirect)
-  Serial number of failed request:  23
-  Current serial number in output stream:  22
-rfinn@localhost:~/github$ locate swrast_dri.so
-/usr/lib/x86_64-linux-gnu/dri/kms_swrast_dri.so
-/usr/lib/x86_64-linux-gnu/dri/swrast_dri.so
-```
