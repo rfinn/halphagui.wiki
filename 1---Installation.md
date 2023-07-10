@@ -6,22 +6,38 @@ halpagui currently relies on
 OR
 * Virgo Filament catalog
 
+
 ## Required Software
 * galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
 * source extractor (packages available for linux machines, and for mac through macports)
 
-## Required Python Modules
-* numpy
-* matplotlib
-* astropy 
-* photutils
-* scipy
-* pyqt5 - need very recent version of this
-* datetime
-* ginga
-* statmorph
 
+### source extractor installation
 
+```
+conda install -c conda-forge astromatic-source-extractor 
+```
+
+## Installation
+
+These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
+
+### create a virtual environment
+```
+cd github/halphagui
+python3 -m venv venv
+```
+then activate environment
+```
+source venv/bin/activate
+```
+Install python requirements
+
+```
+pip3 install -r requirements.txt
+```
+
+## To install packages individually (not recommended)
 ### photutils
 I ran into errors when installing with pip, so instead I did:
 ```
@@ -49,11 +65,6 @@ conda install ginga -c conda-forge
 
 ```
 
-### source extractor installation
-
-```
-conda install -c conda-forge astromatic-source-extractor 
-```
 ### Update pyqt to latest version
 
 ``` 
