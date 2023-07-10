@@ -31,6 +31,8 @@ then activate environment
 ```
 source venv/bin/activate
 ```
+
+### Install required modules 
 Install python requirements
 
 ```
