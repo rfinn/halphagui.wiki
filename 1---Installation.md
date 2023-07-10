@@ -22,7 +22,7 @@ conda install -c conda-forge astromatic-source-extractor
 
 These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
 
-### create a virtual environment
+### Create a Virtual Environment
 ```
 cd github/halphagui
 python3 -m venv venv
