@@ -121,19 +121,26 @@ but I think you can ignore this.
 * Getting loads of errors on galex - maybe this is for galaxies which are outside the galex footprint.  I should catch that in a cleaner way if that is in fact what is happening.
 
 # Build webpage for cutouts
-In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  The program gets the Previous and Next images from the list of subdirectories.  So after running generate_all_cutout_plots.py, move the cutouts to ~/research/Virgo/all-cutouts-20210309/
+In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
+
+I rewrote `build_web_cutouts2.py` so that I can run this is parallel.
+
+Then move to the cutout directory to build the webpages:
+```
+cd /data-pool/Halpha/halphagui-output-20230711/cutouts/
+```
+
+### Test one
 
 ```
-cd /home/rfinn/research/Virgo/gui-output-NGC5846/cutouts
-mv * ~/research/virgo-cutouts/all-cutouts-20210309/
+python ~/github/Virgo/programs/build_web_cutouts2.py --oneimage VFID3236-NGC2592-BOK-20220425-VFID3248
 ```
-Then move to the cutout directory to  build the webpages:
-```
-cd ~/research/Virgo/all-cutouts-20210309/
-```
+
+### Run the full sample
+
 and run the code to build the webpage for each cutout:
 ```
-python ~/github/Virgo/programs/build_web_cutouts.py
+parallel --eta python ~/github/Virgo/programs/build_web_cutouts2.py --oneimage :::: virgo-cutouts.txt
 ```
 # Build index page for cutouts
 
