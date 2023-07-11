@@ -105,7 +105,7 @@ In cutouts subdirectory (e.g. /data-pool/Halpha/halphagui-output-20230711/cutout
 parallel --eta python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal :::: virgo-cutouts.txt
 ```
 
-This is pretty slow, so I rewrote on 2023-07-11 to use parallel.  Forgot to include `--eta` the first time, but I started the job at 14:05. 
+This is pretty slow, so I rewrote on 2023-07-11 to use parallel.  Forgot to include `--eta` the first time, but I started the job at 14:05.  Finished at 14:16, so that's pretty cool!  Not sure how many actually worked...
 
 ### getting some errors 
 * http errors
