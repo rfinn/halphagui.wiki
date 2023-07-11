@@ -142,6 +142,17 @@ and run the code to build the webpage for each cutout:
 ```
 parallel --eta python ~/github/Virgo/programs/build_web_cutouts2.py --oneimage :::: virgo-cutouts.txt
 ```
+
+This one goes pretty fast.  According to the ETA line of the parallel command:
+```
+ETA: 0s Left: 0 AVG: 0.19s  local:0/718/100%/0.2s 
+```
+So the correct math is
+```
+718*.2/60 = 2.39 min
+```
+Not too bad!
+
 # Build index page for cutouts
 
 In the same directory, run:
