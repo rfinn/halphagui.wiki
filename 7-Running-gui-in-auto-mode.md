@@ -102,10 +102,20 @@ python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal VFID
 
 In cutouts subdirectory (e.g. /data-pool/Halpha/halphagui-output-20230711/cutouts/), run
 ```
-parallel python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal :::: virgo-cutouts.txt
+parallel --eta python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal :::: virgo-cutouts.txt
 ```
 
-NOTE: This is pretty slow.  I rewrote on 2023-07-11 to use parallel.  
+This is pretty slow, so I rewrote on 2023-07-11 to use parallel.  Forgot to include `--eta` the first time, but I started the job at 14:05. 
+
+NOTE: getting some http errors
+
+Also got
+```
+libGL error: MESAG-LOADER: failed to open swrast
+```
+but I think you can ignore this.
+
+The program pops up plot windows, and that's pretty annoying because it keeps stealing the focus.  So there is nothing you can do but take a break and let it run.  On that note, I'm going for a swim!
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  The program gets the Previous and Next images from the list of subdirectories.  So after running generate_all_cutout_plots.py, move the cutouts to ~/research/Virgo/all-cutouts-20210309/
