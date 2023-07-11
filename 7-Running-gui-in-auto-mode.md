@@ -145,6 +145,24 @@ python ~/github/halphagui/batch_gui.py --coaddir /media/rfinn/hdata/coadds/virgo
 ```
 Then let it fly.
 
+## Running in auto mode on draco
+
+Activate halphagui venv
+
+```
+cd github/halphagui
+source venv/bin/activate
+```
+
+Move to output directory
+```
+cd /data-pool/Halpha/halphagui-output-20230711
+```
+
+Run in testing mode, which just runs the first image
+```
+python ~/github/halphagui/batch_gui.py --testing
+```
 
 
 # Get cutouts for all galaxies
