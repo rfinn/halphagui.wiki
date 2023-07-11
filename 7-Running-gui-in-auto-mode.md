@@ -185,21 +185,39 @@ cp /data-pool/Halpha/coadds/all-virgo-coadds/virgo-coadds-fullpath.txt .
 parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: virgo-coadds-fullpath.txt > logfile 2>&1 &
 ```
 
+I didn't time this, unfortunately, but the ETA line says the average runtime is 7.2s per galaxy.
+```
+ETA: 0s Left: 0 AVG: 7.17s  local:0/226/100%/7.2s
+```
+So I think the correct math is
+```
+226 * 7.2s /60s = 27.12 min
+```
 
 # Get cutouts for all galaxies
-
-In cutouts subdirectory (e.g. /home/rfinn/research/Virgo/gui-output-NGC5846/cutouts), run
-```
-python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
-```
-On draco
-```
+I rewrote `generate_all_cutout_plots.py` to run in parallel.
 ```
 conda activate virgo
-python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py
 ```
+
+In the cutout directory (e.g.  on draco /data-pool/Halpha/halphagui-output-20230711/cutouts/), create a list of all the cutout directories:
 ```
-NOTE: This is pretty slow.  I rewrote on 2023-06-27 to using mp but haven't tested it yet.
+ls -d VFID* > virgo-cutouts.txt
+```
+This creates a list of 718 cutout directories, which includes objects that were observed multiple times.
+
+## Test one galaxy
+```
+python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal VFID3236-NGC2592-BOK-20220425-VFID3248
+```
+## Run on the full sample
+
+In cutouts subdirectory (e.g. /data-pool/Halpha/halphagui-output-20230711/cutouts/), run
+```
+parallel python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal :::: virgo-cutouts.txt
+```
+
+NOTE: This is pretty slow.  I rewrote on 2023-07-11 to use parallel.  
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  The program gets the Previous and Next images from the list of subdirectories.  So after running generate_all_cutout_plots.py, move the cutouts to ~/research/Virgo/all-cutouts-20210309/
