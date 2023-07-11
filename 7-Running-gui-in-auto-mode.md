@@ -1,95 +1,9 @@
 The gui can be run in auto mode to generate a first-pass of the analysis.  The results can be inspected, and then galaxies that require more interaction can be run again in interactive mode.
-# Need to rerun halphagui with v2 catalogs
-Everything so far has used the v1 catalogs.
 
-# HDI data
-
-I have all of the HDI data in 
-
-```
-/mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-HDI
-```
-
-This is all the data from 2017, 2018 and 2020 - 31 pointings in total.  There is one additional pointing that is made from the combination of pointings 12 and 13 in the 2017 data.
-
-# INT data
-
-# BOK data
-
-We had two runs at the Bok 2.3m in March and April of 2021.  The images were reduced by F. Valdes using the noao pipeline, and I then wrote <a href="https://github.com/rfinn/HalphaImaging/blob/master/python3/BOK_run_swarp.py">a program to coadd the images.</a> 
-
-The individual images are in
-
-```
-/media/rfinn/hdata/BOK2021pipeline/rawimages/
-```
-
-This is the directory where I build the coadds by calling (as the last step):
-```
- python ~/github/HalphaImaging/python3/BOK_run_swarp.py --filestring ksb --swarp --getzp --normbyexptime
-```
-
-The images are named
-```
-nVF-20210414-BOK-VFID0422-Ha4.fits  
-VF-20210414-BOK-VFID0422-Ha4.weight.fits  
-nVF-20210414-BOK-VFID0422-r.fits  
-VF-20210414-BOK-VFID0422-r.weight.fits
-```
-I then copy the mosaics to 
-```
-/media/rfinn/hata/coadds/BOK2021pipeline/
-```
-and change `nVF` to `VF`.
-
-# Build PSF images for all coadds at once
-
-From the directory where you want the psf images (e.g. /media/rfinn/hdata/psf-images/), run
-
-```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/BOK2021pipeline/
-```
-
-This will create the psf images and plots in the current directory.
-
-For the BOK images, the command is
-```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/virgo-coadds-int-2022/ --int
-```
+Running in July 2023 with v2 catalogs.
 
 
-For the BOK images, the command is
-```
-python ~/github/halphagui/batch_buildpsf.py --coaddir /media/rfinn/hdata/coadds/BOK2021pipeline/ --bok
-```
 
-# Build webpage for coadds
-
-This program has the paths to the relevant files coded in, and I have cases for running this on my laptop vs the virgo vms, and for HDI, INT, and Becky's NGC data.  You need to set these flags in the program before running.  I should try to make this more general, especially if we are going to run all of the group data through this...
-
-The directory with the coadds and the output directory for the html are specified, so it doesn't matter which directory you run this code from.
-
-```
-python ~/github/Virgo/programs/build_web_coadds.py
-```
-
-
-# Create index page
-
-This code will look in ~/research/Virgo/html-dev/coadds/ and grab all the folder names.  It then makes the index.html file.
-
-Run from /home/rfinn/research/Virgo/html-dev/coadds
-
-```
-/home/rfinn/github/Virgo/programs/build_coadd_index.py
-```
-
-# Make sure coadded images are the same size
-
-NGC5846 pointing 7 images are different sizes.  Need to align them.
-```
-python ~/github/HalphaImaging/python3/INT_align_images.py --image1 nNGC5846_07Ha.fits --image2 nNGC5846_07R.fits
-```
 # Run gui in auto mode
 
 ```
@@ -118,32 +32,6 @@ optional arguments:
                      /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/
 
 ```
-Becky's images don't have associated weight files.  Will need to update the gui to handle the case where a weight file is not found.  Nevermind - halphamain.py already accounts for this.
-
-EXAMPLE 1:
-
-Running on NGC5846 mosaic data from Becky.  On my laptop, from ~/research/Virgo/gui-output-NGC5846/ directory, I ran:
-```
-python ~/github/halphagui/batch_gui.py --coaddir /home/rfinn/data/reduced/NGC5846/ --mosaic
-
-```
-
-EXAMPLE 2:
-
-running on 90prime data on the virgo vms
-
-```
-python ~/github/halphagui/batch_gui.py --coaddir /mnt/qnap_home/rfinn/Halpha/reduced/virgo-coadds-BOK-2021/ --bok --psfdir /mnt/qnap_home/rfinn/Halpha/reduced/psf-images/
-```
-
-EXAMPLE 3:
-
-running on INT 20222 data on the virgo laptop
-
-```
-python ~/github/halphagui/batch_gui.py --coaddir /media/rfinn/hdata/coadds/virgo-coadds-INT-2022/  --psfdir /media/rfinn/hdata/psf-images/
-```
-Then let it fly.
 
 # Running in auto mode on draco
 
