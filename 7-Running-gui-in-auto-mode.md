@@ -145,7 +145,9 @@ python ~/github/halphagui/batch_gui.py --coaddir /media/rfinn/hdata/coadds/virgo
 ```
 Then let it fly.
 
-## Running in auto mode on draco
+# Running in auto mode on draco
+
+## Set up environment
 
 Activate halphagui venv
 
@@ -154,14 +156,33 @@ cd github/halphagui
 source venv/bin/activate
 ```
 
+## Create a list of all the Virgo r-band coadds
+```
+cd /data-pool/Halpha/coadds/all-virgo-coadds
+python ~/github/Virgo/programs/get_coadd_names.py 
+```
+
+This creates `virgo-coadds-fullpath.txt`, with the full path to one coadd per line.
+
+## Create new output directory
 Move to output directory
 ```
 cd /data-pool/Halpha/halphagui-output-20230711
 ```
-
+## Run a test
 Run in testing mode, which just runs the first image
 ```
 python ~/github/halphagui/batch_gui.py --testing
+```
+
+## Run batch_gui in parallel
+copy the list of files to the current directory (just to shorten the parallel command)
+```
+cp /data-pool/Halpha/coadds/all-virgo-coadds/virgo-coadds-fullpath.txt .
+```
+
+```
+parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: virgo-coadds-fullpath.txt > logfile 2>&1 &
 ```
 
 
