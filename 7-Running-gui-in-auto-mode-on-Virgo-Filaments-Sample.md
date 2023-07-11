@@ -157,12 +157,13 @@ Not too bad!
 
 In the same directory, run:
 ```
-python /home/rfinn/github/Virgo/programs/build_index_cutouts.py
+python ~/github/Virgo/programs/build_cutout_index.py
 ```
 
 # Sync webpages to live website
 
 ```
-cd ~/research/Virgo-dev/html-dev/
+cd /data-pool/Halpha/html-dev/
+rsync -avz cutouts facultyweb.siena.edu:public_html/virgo/.
 
 ```
