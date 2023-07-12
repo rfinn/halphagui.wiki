@@ -81,6 +81,7 @@ copy the list of files to the current directory (just to shorten the parallel co
 cp /data-pool/Halpha/coadds/all-virgo-coadds/virgo-coadds-fullpath.txt .
 ```
 
+Then use `parallel` to run the program on each file in the `virgo-coadds-fullpath.txt` file:
 ```
 parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: virgo-coadds-fullpath.txt > logfile 2>&1 &
 ```
