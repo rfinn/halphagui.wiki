@@ -33,7 +33,7 @@ optional arguments:
 
 ```
 
-# Running in auto mode on draco
+# Running gui in auto mode on draco
 
 ## Set up environment
 
