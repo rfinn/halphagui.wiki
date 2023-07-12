@@ -153,6 +153,12 @@ So the correct math is
 ```
 Not too bad!
 
+The second time through I got a little longer time:
+```
+ETA: 0s Left: 0 AVG: 0.28s  local:0/718/100%/0.3s 
+```
+
+
 # Build index page for cutouts
 
 In the same directory, run:
