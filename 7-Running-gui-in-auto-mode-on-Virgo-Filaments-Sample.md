@@ -83,7 +83,9 @@ So I think the correct math is
 ```
 
 # Get cutouts for all galaxies
-I rewrote `generate_all_cutout_plots.py` to run in parallel.
+
+This is the step where I download the legacy, galex, and wise images for each galaxy.
+I rewrote `generate_all_cutout_plots.py` in July 2023 to run in parallel.
 ```
 conda activate virgo
 ```
