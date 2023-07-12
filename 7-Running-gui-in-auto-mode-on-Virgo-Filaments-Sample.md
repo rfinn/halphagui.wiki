@@ -56,7 +56,7 @@ cd /data-pool/Halpha/coadds/all-virgo-coadds
 python ~/github/Virgo/programs/get_coadd_names.py 
 ```
 
-This creates `virgo-coadds-fullpath.txt`, with the full path to one coadd per line.
+This creates `virgo-coadds-fullpath.txt`, with the full path to each coadd, with one coadd per line.
 
 ## Create new output directory
 Move to output directory
