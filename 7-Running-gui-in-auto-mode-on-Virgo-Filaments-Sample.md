@@ -44,6 +44,12 @@ cd github/halphagui
 source venv/bin/activate
 ```
 
+or, from any directory:
+
+```
+source ~/github/halphagui/venv/bin/activate
+```
+
 ## Create a list of all the Virgo r-band coadds
 ```
 cd /data-pool/Halpha/coadds/all-virgo-coadds
