@@ -169,6 +169,7 @@ python ~/github/Virgo/programs/build_cutout_index.py
 ```
 
 # Sync webpages to live website
+When finished, I move the html files from draco to facultyweb.siena.edu.
 
 ```
 cd /data-pool/Halpha/html-dev/
