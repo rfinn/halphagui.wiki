@@ -135,6 +135,42 @@ but I think you can ignore this.
 
 * Getting loads of errors on galex - maybe this is for galaxies which are outside the galex footprint.  I should catch that in a cleaner way if that is in fact what is happening.
 
+# Gather results from the gui
+
+The gui generates one output file for coadded image.  The output file includes the username of the person who generated, plus the date on which the file was made.  For example:
+
+```
+VF-182.849+42.808-BOK-20210414-VFID1901-data-rfinn-2023-Jul-12.fits
+```
+I wrote a program to stack all of the output tables into one table.  Run this from the output directory, such as 
+
+```
+/data-pool/Halpha/halphagui-output-20230712
+```
+
+To run the program, type:
+```
+python ~/github/Virgo/programs/stack-gui-halpha-tables.py
+```
+This creates
+```python
+outtab_name = 'halphagui-output-combined-{}.fits'.format(str_date_today)
+```
+
+From laptop:
+```
+cd ~/research/Virgo/halpha-tables/
+scp draco:/data-pool/Halpha/halphagui-output-20230712/halphagui-output* .
+```
+  
+To incorporate the halpha info into the v2 tables, I need to update the filename in `write_subtables_v2.py` and then rerun that:
+
+```
+# rebuilding catalogs
+%run ~/github/Virgo/programs/write_subtables_v2.py --version v2 --north
+c.runall()
+```
+
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
 
