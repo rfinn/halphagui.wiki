@@ -272,8 +272,7 @@ When finished, I move the html files from draco to facultyweb.siena.edu.
 ```
 cd ..
 ```
+
 ```
-
 rsync -avz cutouts facultyweb.siena.edu:public_html/virgo/.
-
 ```
