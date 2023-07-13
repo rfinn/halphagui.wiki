@@ -142,6 +142,19 @@ The gui generates one output file for coadded image.  The output file includes t
 ```
 VF-182.849+42.808-BOK-20210414-VFID1901-data-rfinn-2023-Jul-12.fits
 ```
+
+For some reason, one image is wacky (`VF-171.935+25.655-INT-20190207-p078`), and the resulting file contains like 6000 galaxies, instead of just the galaxies on the FOV.  This file is much bigger than the others:
+```
+-rw-rw-r-- 1 rfinn rfinn 105K Jul 12 21:18 VF-138.187+31.799-INT-20190209-lmp020-data-rfinn-2023-Jul-12.fits
+-rw-rw-r-- 1 rfinn rfinn 105K Jul 12 21:18 VF-122.386+22.680-INT-20190207-lmp001-data-rfinn-2023-Jul-12.fits
+-rw-rw-r-- 1 rfinn rfinn  11M Jul 12 21:18 VF-171.935+25.655-INT-20190207-p078-data-rfinn-2023-Jul-12.fits
+-rw-rw-r-- 1 rfinn rfinn 102K Jul 12 21:18 VF-150.623+24.661-HDI-20200227-p006-data-rfinn-2023-Jul-12.fits
+-rw-rw-r-- 1 rfinn rfinn 102K Jul 12 21:18 VF-149.471+32.364-INT-20190211-p045-data-rfinn-2023-Jul-12.fits
+
+```
+Move this to the inactive directory before stacking the tables.  NOTE: need to figure out what is going wrong with this one.
+
+
 I wrote a program to stack all of the output tables into one table.  Run this from the output directory, such as 
 
 ```
@@ -152,6 +165,17 @@ To run the program, type:
 ```
 python ~/github/Virgo/programs/stack-gui-halpha-tables.py
 ```
+The output is
+```
+(venv) rfinn@draco:/data-pool/Halpha/halphagui-output-20230712$ python ~/github/Virgo/programs/stack-gui-halpha-tables.py
+Found 224 files to stack
+
+getting total number of lines
+nlines = 876
+filling in output table
+writing output table
+```
+
 This creates
 ```python
 outtab_name = 'halphagui-output-combined-{}.fits'.format(str_date_today)
@@ -165,11 +189,32 @@ scp draco:/data-pool/Halpha/halphagui-output-20230712/halphagui-output* .
   
 To incorporate the halpha info into the v2 tables, I need to update the filename in `write_subtables_v2.py` and then rerun that:
 
-```
+```python
 # rebuilding catalogs
 %run ~/github/Virgo/programs/write_subtables_v2.py --version v2 --north
 c.runall()
 ```
+
+The normal output regarding the `get_halpha` function looks like this:
+```
+######################
+Running get_halpha
+######################
+
+number of duplicates =  164
+Halpha sources that are listed multiple times in the halpha file:
+	1 observation :  525
+	2 observations:  141
+	3 observations:  23
+number of columns after removing cols =  228
+number of Halpha matches =  689
+calculating snr
+setting HAflag
+writing hafile
+finished writing hafile
+```
+
+Finally, upload the new halpha file `vf_v2_halpha.fits` to the google drive folder.
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
