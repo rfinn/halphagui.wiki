@@ -257,16 +257,23 @@ NOTE: a lot of the legacy images did not transfer the first time, or the second 
 
 # Build index page for cutouts
 
-In the same directory, run:
+Move to the html director (`/data-pool/Halpha/html_dev/cutouts`):
+```
+cd /data-pool/Halpha/html-dev/cutouts/
+```
+
+Then run
 ```
 python ~/github/Virgo/programs/build_cutout_index.py
 ```
 
 # Sync webpages to live website
 When finished, I move the html files from draco to facultyweb.siena.edu.
-
 ```
-cd /data-pool/Halpha/html-dev/
+cd ..
+```
+```
+
 rsync -avz cutouts facultyweb.siena.edu:public_html/virgo/.
 
 ```
