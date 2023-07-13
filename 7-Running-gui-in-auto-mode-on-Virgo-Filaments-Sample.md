@@ -107,7 +107,7 @@ In the cutout directory (e.g.  on draco /data-pool/Halpha/halphagui-output-20230
 ```
 ls -d VFID* > virgo-cutouts.txt
 ```
-This creates a list of 718 cutout directories, which includes objects that were observed multiple times.
+This creates a list of 741 cutout directories, which includes objects that were observed multiple times.
 
 ## Test one galaxy
 ```
