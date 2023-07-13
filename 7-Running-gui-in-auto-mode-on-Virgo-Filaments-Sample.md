@@ -152,7 +152,11 @@ For some reason, one image is wacky (`VF-171.935+25.655-INT-20190207-p078`), and
 -rw-rw-r-- 1 rfinn rfinn 102K Jul 12 21:18 VF-149.471+32.364-INT-20190211-p045-data-rfinn-2023-Jul-12.fits
 
 ```
-Move this to the inactive directory before stacking the tables.  NOTE: need to figure out what is going wrong with this one.
+Move this to the inactive directory before stacking the tables.  NOTE: looked at the coadd in more detail, and the one galaxy in the FOV has a filter correction of over a factor of 8.  This galaxy was observed at the BOK, so I am moving this image to `/data-pool/Halpha/coadds/all-virgo-coadds/inactive`.
+
+```
+mv VF-171.935+25.655-INT-20190207-p078* inactive/.
+```
 
 
 I wrote a program to stack all of the output tables into one table.  Run this from the output directory, such as 
