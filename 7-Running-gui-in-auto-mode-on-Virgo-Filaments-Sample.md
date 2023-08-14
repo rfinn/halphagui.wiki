@@ -63,7 +63,7 @@ Create a new output directory off of `/data-pool/Halpha/`:
 
 ```
 cd /data-pool/Halpha
-mkdir halphagui-outout-20230711
+mkdir halphagui-output-20230711
 ```
 Move to output directory
 ```
