@@ -199,6 +199,12 @@ To incorporate the halpha info into the v2 tables, I need to update the filename
 c.runall()
 ```
 
+Or run from the command line as:
+```python
+# rebuilding catalogs
+python ~/github/Virgo/programs/write_subtables_v2.py --version v2 --north
+```
+
 The normal output regarding the `get_halpha` function looks like this:
 ```
 ######################
