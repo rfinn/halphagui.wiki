@@ -233,14 +233,14 @@ cd /data-pool/Halpha/halphagui-output-20230711/cutouts/
 ### Test one
 
 ```
-python ~/github/Virgo/programs/build_web_cutouts2.py --oneimage VFID3236-NGC2592-BOK-20220425-VFID3248
+python ~/github/havirgo/python/build_web_cutouts2.py --oneimage VFID3236-NGC2592-BOK-20220425-VFID3248
 ```
 
 ### Run the full sample
 
 and run the code to build the webpage for each cutout:
 ```
-parallel --eta python ~/github/Virgo/programs/build_web_cutouts2.py --oneimage :::: virgo-cutouts.txt
+parallel --eta python ~/github/havirgo/python/build_web_cutouts2.py --oneimage :::: virgo-cutouts.txt
 ```
 
 This one goes pretty fast.  According to the ETA line of the parallel command:
@@ -268,7 +268,7 @@ cd /data-pool/Halpha/html-dev/cutouts/
 
 Then run
 ```
-python ~/github/Virgo/programs/build_cutout_index.py
+python ~/github/havirgo/python/build_cutout_index.py
 ```
 
 # Sync webpages to live website
