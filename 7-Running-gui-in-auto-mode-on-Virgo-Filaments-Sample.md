@@ -270,6 +270,18 @@ ETA: 0s Left: 0 AVG: 0.28s  local:0/718/100%/0.3s
 ```
 NOTE: a lot of the legacy images did not transfer the first time, or the second or third time, for that matter.  I don't know if this is because I am querying the website too many times.  Would be good to figure out a solution for this...
 
+### To Fill In Galaxies with Missing Legacy Images
+
+Move to cutouts directory, e.g.:
+
+```
+cd /data-pool/Halpha/halphagui-output-20230818/cutouts
+```
+Then run the following:
+```
+python ~/github/havirgo/python/runone_cutout_web.py VFID0474-WISEAJ114424.53+605302.6-BOK-20210417-VFID0520
+```
+
 # Build index page for cutouts
 
 Move to the html director (`/data-pool/Halpha/html_dev/cutouts`):
