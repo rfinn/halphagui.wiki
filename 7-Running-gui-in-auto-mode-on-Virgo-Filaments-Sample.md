@@ -224,7 +224,12 @@ writing hafile
 finished writing hafile
 ```
 
-Finally, upload the new halpha file `vf_v2_halpha.fits` to the google drive folder.
+Finally, upload the new halpha file `vf_v2_halpha.fits` to the google drive folder.  And then rsync the tables to draco:
+
+```
+cd ~/research/Virgo/tables-north/v2/
+rsync -avz * draco:research/Virgo/tables-north/v2/
+```
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
