@@ -228,7 +228,7 @@ Finally, upload the new halpha file `vf_v2_halpha.fits` to the google drive fold
 
 ```
 cd ~/research/Virgo/tables-north/v2/
-rsync -avz * draco:research/Virgo/tables-north/v2/
+rsync -avz * draco:research/Virgo/tables-north/v2/.
 ```
 
 # Build webpage for cutouts
