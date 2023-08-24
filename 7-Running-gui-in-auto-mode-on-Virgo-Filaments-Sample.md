@@ -95,6 +95,12 @@ So I think the correct math is
 226 * 7.2s /60s = 27.12 min
 ```
 
+Made some updates, and the gui is taking A LOT longer to run, like 41 sec per target.  :(  I will need to figure out what is taking so long...
+* added sky measurement for halpha image in photwrapper.py.  I took this out b/c I thought this was the time sink, but it's still pretty long.  It could be that a few fields with really large galaxies are bringing up the average.
+* I'm calculating M20, but this can't be the difference.
+
+
+
 ### When things go wrong
 
 About 32 images failed, either b/c galfit or photutils failed.  I added exceptions to handle this, so that you can have failures for one galaxy in FOV but still get data for the remaining galaxies.
