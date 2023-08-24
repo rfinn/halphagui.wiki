@@ -95,6 +95,19 @@ So I think the correct math is
 226 * 7.2s /60s = 27.12 min
 ```
 
+### When things go wrong
+
+About 32 images failed, either b/c galfit or photutils failed.  I added exceptions to handle this, so that you can have failures for one galaxy in FOV but still get data for the remaining galaxies.
+
+```
+python ~/github/havirgo/programs/get_gui_failures.txt halphagui-output-2023-Aug-24.fits
+```
+This will get the list of galaxies with `ELLIP_XCENTROID == 0` and create a new filelist to feed into parallel.
+
+```
+parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: gui_failures_fullpath.txt
+``` 
+
 # Get cutouts for all galaxies
 
 This is the step where I download the legacy, galex, and wise images for each galaxy.
