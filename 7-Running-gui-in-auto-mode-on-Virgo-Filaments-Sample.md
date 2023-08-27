@@ -115,6 +115,11 @@ no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20
 
 ```
 
+The BOK r-band image was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
+
+The INT image looks ok (contains 1 CO source).  Rerunning gui:
+
+
 ### Searching for failed galaxies
 This might not be relevant anymore b/c I added a bunch of exceptions to handle failures of individual galaxies without throwing an error for the entire image.  I could update this to look for images where ALL of the galaxies have zeros.
 
