@@ -107,17 +107,20 @@ Made some updates, and the gui is taking A LOT longer to run, like 41 sec per ta
 
 ```
 (venv) rfinn@draco:/data-pool/Halpha/halphagui-output-20230826$ python ~/github/havirgo/python/get_coadds_missing_gui_output.py 
+```
+
+This gives the output:
+```
 
 Checking for coadds in virgo-coadds-fullpath.txt with no output file
 
-no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-171.935+25.655-INT-20190207-p078-r-shifted.fits
 no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20210418-VFID4796-r.fits
 
 ```
 
-The BOK r-band image was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
+TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
 
-The INT image looks ok (contains 1 CO source).  Rerunning gui:
+
 
 
 ### Searching for failed galaxies
