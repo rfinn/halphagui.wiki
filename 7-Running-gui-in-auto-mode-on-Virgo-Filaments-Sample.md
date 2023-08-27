@@ -101,7 +101,23 @@ Made some updates, and the gui is taking A LOT longer to run, like 41 sec per ta
 
 
 
-### When things go wrong
+## When things go wrong
+
+### Check for coadds with no output file
+
+```
+(venv) rfinn@draco:/data-pool/Halpha/halphagui-output-20230826$ python ~/github/havirgo/python/get_coadds_missing_gui_output.py 
+
+Checking for coadds in virgo-coadds-fullpath.txt with no output file
+
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-171.935+25.655-INT-20190207-p078-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20210418-VFID4796-r.fits
+
+```
+
+### Searching for failed galaxies
+This might not be relevant anymore b/c I added a bunch of exceptions to handle failures of individual galaxies without throwing an error for the entire image.  I could update this to look for images where ALL of the galaxies have zeros.
+
 
 About 32 images failed, either b/c galfit or photutils failed.  I added exceptions to handle this, so that you can have failures for one galaxy in FOV but still get data for the remaining galaxies.
 
@@ -113,6 +129,8 @@ This will get the list of galaxies with `ELLIP_XCENTROID == 0` and create a new 
 ```
 parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: gui_failures_fullpath.txt
 ``` 
+
+
 
 # Get cutouts for all galaxies
 
