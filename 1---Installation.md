@@ -7,32 +7,14 @@ OR
 * Virgo Filament catalog
 
 
-## Required Software (non-python)
-* galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
-* source extractor (packages available for linux machines, and for mac through macports)
-
-
-### source extractor installation
-
-```
-conda install -c conda-forge astromatic-source-extractor 
-```
-
-### Scamp ##
-- anaconda3 libraries were not found by scamp.
-- made a symbolic link
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
-
-
-### SWARP ##
-what version?
 
 # Python Installation
 
-These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
+
 
 ## Using a Virtual Environment (conda instructions below)
+These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
+
 ### Create a Virtual Environment
 ```
 cd github/halphagui
@@ -66,6 +48,27 @@ And install the python requirements:
 ```
 pip3 install -r requirements.txt
 ```
+
+## Additional Required Software (non-python)
+* galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
+* source extractor (packages available for linux machines, and for mac through macports)
+
+
+### source extractor installation
+
+```
+conda install -c conda-forge astromatic-source-extractor 
+```
+
+### Scamp ##
+- anaconda3 libraries were not found by scamp.
+- made a symbolic link
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
+
+
+### SWARP ##
+what version?
 
 ### Test ginga
 
