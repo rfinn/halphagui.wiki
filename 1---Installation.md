@@ -39,50 +39,6 @@ Install python requirements
 pip3 install -r requirements.txt
 ```
 
-## To install packages individually (not recommended)
-### photutils
-I ran into errors when installing with pip, so instead I did:
-```
-conda install photutils -c astropy
-```
-And was able to successfully run these tests: 
-
-```
->>> import photutils
->>> photutils.test()
-```
-For more details, see https://photutils.readthedocs.io/en/stable/install.html
-
-### statmorph installation
-
-```
-conda install -c conda-forge statmorph
-```
-### Ginga installation
-
-see here https://ginga.readthedocs.io/en/stable/install.html
-  * I installed on my debian system using 
-```
-conda install ginga -c conda-forge
-
-```
-
-### Update pyqt to latest version
-
-``` 
-sudo /usr/local/anaconda3/bin/pip install pyqt5
-```
-
-or if anaconda is installed in your home directory
-
-``` 
-pip install pyqt5
-```
-
-then explicitly tell ginga to use pyqt5
-```
-export QT_API=pyqt5
-```
 
 ### Test ginga
 
@@ -120,10 +76,17 @@ Will look into this more later.  It doesn't seem to prevent the halphagui from r
 
 then magically, ginga started to work!!!
 
+# Additional Software (non-python)
 ## Scamp ##
 - anaconda3 libraries were not found by scamp.
 - made a symbolic link
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
+
+## SWARP ##
+- anaconda3 libraries were not found by scamp.
+- made a symbolic link
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
