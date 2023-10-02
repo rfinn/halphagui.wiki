@@ -18,6 +18,16 @@ OR
 conda install -c conda-forge astromatic-source-extractor 
 ```
 
+### Scamp ##
+- anaconda3 libraries were not found by scamp.
+- made a symbolic link
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
+  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
+
+
+### SWARP ##
+what version?
+
 ## Installation
 
 These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
@@ -76,17 +86,4 @@ Will look into this more later.  It doesn't seem to prevent the halphagui from r
 
 then magically, ginga started to work!!!
 
-# Additional Software (non-python)
-## Scamp ##
-- anaconda3 libraries were not found by scamp.
-- made a symbolic link
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
-
-
-## SWARP ##
-- anaconda3 libraries were not found by scamp.
-- made a symbolic link
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
-  - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
