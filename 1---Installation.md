@@ -1,4 +1,10 @@
-## Required Catalogs
+# Required Catalogs
+
+If you are running the halphgui in actual gui mode, you will need to have some source catalogs.
+
+If we are just using some of the functions within halphagui, like photwrapper.py or maskwrapper.py, then you don't need these catalogs.
+
+
 halpagui currently relies on
 * NASA-Sloan Atlas
 * Arecibo Galaxy Catalog
