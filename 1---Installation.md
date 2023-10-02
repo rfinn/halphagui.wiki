@@ -55,7 +55,7 @@ And install the python requirements:
 pip3 install -r requirements.txt
 ```
 
-## Additional Required Software (non-python)
+# Additional Required Software (non-python)
 * galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
 * source extractor (packages available for linux machines, and for mac through macports)
 
