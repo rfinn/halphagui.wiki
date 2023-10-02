@@ -28,10 +28,11 @@ conda install -c conda-forge astromatic-source-extractor
 ### SWARP ##
 what version?
 
-## Installation
+# Python Installation
 
 These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
 
+## Using a Virtual Environment (conda instructions below)
 ### Create a Virtual Environment
 ```
 cd github/halphagui
@@ -48,7 +49,23 @@ Install python requirements
 ```
 pip3 install -r requirements.txt
 ```
+## Creating a conda environment
 
+Create a conda environment called halphagui (or whatever you want to name it):
+```
+conda create -n halphagui python=3.9
+```
+
+Then activate your new environment:
+```
+conda activate halphagui
+```
+
+And install the python requirements:
+
+```
+pip3 install -r requirements.txt
+```
 
 ### Test ginga
 
