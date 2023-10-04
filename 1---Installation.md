@@ -74,7 +74,7 @@ conda install -c conda-forge astromatic-source-extractor
 
 
 ### SWARP ##
-On a mac, you can install swarp using macports.
+On a mac, you can install swarp using macports (https://www.macports.org/).
 
 In your terminal, type:
 ```
