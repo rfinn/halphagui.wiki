@@ -98,6 +98,8 @@ So I think the correct math is
 Made some updates, and the gui is taking A LOT longer to run, like 41 sec per target.  :(  I will need to figure out what is taking so long...
 * added sky measurement for halpha image in photwrapper.py.  I took this out b/c I thought this was the time sink, but it's still pretty long.  It could be that a few fields with really large galaxies are bringing up the average.
 * I'm calculating M20, but this can't be the difference.
+* Jan 2024: this is still taking a LONG time.  I'm going to submit an issue.  I'm guessing that a few galaxies are sucking up a lot of time, and average time per pointing is moving northward of 56 s with 5 still remaining (compared to 7 sec).  I probably need to set a max size for the cutouts, or put in some cutout sizes by hand for the biggest galaxies.  For example, M51 does not need a cutout 2.5x the size of the galaxy - this is just way too big, and more than I need to get a good sky value.
+
 
 
 
@@ -118,7 +120,7 @@ no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20
 
 ```
 
-TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
+DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
 
 
 
