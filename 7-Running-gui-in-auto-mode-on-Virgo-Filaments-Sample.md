@@ -302,6 +302,8 @@ Then move to the cutout directory to build the webpages:
 cd /data-pool/Halpha/halphagui-output-20230711/cutouts/
 ```
 
+As of now, you will need to edit build_web_cutouts2.py to point to the correct file with the combined halpha results, like `halphagui-output-combined-2024-Jan-04.fits`.  TODO - find the latest output file in an automated way, or call the program to stack the files and then look for the latest one.
+
 ### Test one
 
 ```
