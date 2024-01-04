@@ -135,6 +135,7 @@ This might not be relevant anymore b/c I added a bunch of exceptions to handle f
 
 About 32 images failed, either b/c galfit or photutils failed.  I added exceptions to handle this, so that you can have failures for one galaxy in FOV but still get data for the remaining galaxies.
 
+(this doesn't make sense - need to revisit this an fix the documentation below.)
 ```
 python ~/github/havirgo/programs/get_gui_failures.txt halphagui-output-2023-Aug-24.fits
 ```
@@ -148,10 +149,19 @@ parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: gui_failur
 
 # Get cutouts for all galaxies
 
-This is the step where I download the legacy, galex, and wise images for each galaxy.
-I rewrote `generate_all_cutout_plots.py` in July 2023 to run in parallel.
+This is the step where I download the legacy, galex, and wise images for each galaxy.  I usually open another tab in the terminal where I ran the gui in batch mode.  The gui requires the halphagui venv, whereas the following code requires the virgo conda environment.  In the new tab:
+
 ```
+ssh draco
 conda activate virgo
+
+```
+
+I rewrote `generate_all_cutout_plots.py` in July 2023 to run in parallel.
+
+First, move to the cutout directory, e.g.:
+```
+cd /data-pool/Halpha/halphagui-output-20230711/cutouts/
 ```
 
 In the cutout directory (e.g.  on draco /data-pool/Halpha/halphagui-output-20230711/cutouts/), create a list of all the cutout directories:
