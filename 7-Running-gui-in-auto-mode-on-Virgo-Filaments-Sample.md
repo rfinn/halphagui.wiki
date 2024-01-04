@@ -99,7 +99,7 @@ Made some updates, and the gui is taking A LOT longer to run, like 41 sec per ta
 * added sky measurement for halpha image in photwrapper.py.  I took this out b/c I thought this was the time sink, but it's still pretty long.  It could be that a few fields with really large galaxies are bringing up the average.
 * I'm calculating M20, but this can't be the difference.
 * Jan 2024: this is still taking a LONG time.  I'm going to submit an issue.  I'm guessing that a few galaxies are sucking up a lot of time, and average time per pointing is moving northward of 56 s with 5 still remaining (compared to 7 sec).  I probably need to set a max size for the cutouts, or put in some cutout sizes by hand for the biggest galaxies.  For example, M51 does not need a cutout 2.5x the size of the galaxy - this is just way too big, and more than I need to get a good sky value.
-
+* The dramatic increase in computation time could also be due to running STATMORPH, as this code is pretty slow.
 
 
 
