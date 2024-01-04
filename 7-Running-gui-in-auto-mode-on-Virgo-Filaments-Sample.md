@@ -120,7 +120,7 @@ no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20
 
 ```
 
-DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...
+DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...  BUT need to make sure that the correct image was used when creating the cutouts, so run this through the gui again.
 
 
 
