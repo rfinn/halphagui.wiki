@@ -317,6 +317,8 @@ NOTE: a lot of the legacy images did not transfer the first time, or the second 
 
 ### To Fill In Galaxies with Missing Legacy Images
 
+For some reason, getting the legacy images fails a lot!  I think it is because I am querying too quickly and exceeded some kind of request rate threshold that is in place.  TODO: revisit email thread about this, and maybe add a delay before each query.  (BTW, I LOVE draco!)
+
 Move to cutouts directory, e.g.:
 
 ```
