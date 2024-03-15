@@ -366,5 +366,6 @@ cd ..
 ```
 
 ```
-rsync -avz cutouts facultyweb.siena.edu:public_html/virgo/.
+rsync -avz cutouts fitsxfr.siena.edu:/var/www/html/fits/virgo/.
+
 ```
