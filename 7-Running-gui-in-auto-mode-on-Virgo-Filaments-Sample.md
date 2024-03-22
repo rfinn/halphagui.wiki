@@ -243,6 +243,17 @@ filling in output table
 writing output table
 ```
 
+Rerunning again on March 22, 2024 and get the following output:
+```
+(virgo) rfinn@draco:/data-pool/Halpha/halphagui-output-20240104$ python ~/github/Virgo/programs/stack-gui-halpha-tables.py 
+Found 226 files to stack
+
+getting total number of lines
+nlines = 873
+filling in output table
+writing output table
+
+```
 This creates
 ```python
 outtab_name = 'halphagui-output-combined-{}.fits'.format(str_date_today)
