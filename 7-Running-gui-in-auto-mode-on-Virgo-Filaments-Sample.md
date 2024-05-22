@@ -178,9 +178,14 @@ mv VF-246.890+21.522-BOK-20220426-VFID3598-r-shifted.fits VF-246.890+21.523-BOK-
 mv VF-246.890+21.522-BOK-20220426-VFID3598-r.weight-shifted.fits VF-246.890+21.523-BOK-20220426-VFID3598-r.weight-shifted.fits
 ```
 
+**WAIT**
+Actually, this is not the best solution - need to update HAIMAGE in the header of the r-band image
+
+#### Other Issues
 DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...  BUT need to make sure that the correct image was used when creating the cutouts, so run this through the gui again.
 
 
+#### Running one coadd at a time
 You can then run the gui for one coadd as needed using:
 
 ```
