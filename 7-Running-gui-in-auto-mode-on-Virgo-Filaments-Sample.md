@@ -125,6 +125,59 @@ no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-235.011+12.538-BOK-20
 
 ```
 
+#### Naming Inconsistencies
+
+2024-05-22 - after rerunning with updated cutout sizes and shifted r-band images, I ran into a problem where 7 BOK fields did not run through gui.  This is because coordinates are different between r and halpha images.  It looks like I renamed the r-band images before, so I will need to do this again (old-BOK-rband directory contains the prior versions, and these have coords that match the halpha).
+
+```
+rfinn@draco:/data-pool/Halpha/halphagui-output-20240521$ python ~/github/havirgo/python/get_coadds_missing_gui_output.py
+
+Checking for coadds in virgo-coadds-fullpath.txt with no output file
+
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-153.444+43.506-BOK-20210416-VFID1844-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-182.849+42.809-BOK-20210414-VFID1901-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-193.962+29.362-BOK-20210416-VFID2997-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-204.718+33.227-BOK-20220426-VFID2661-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-217.952+07.680-BOK-20210414-VFID5541-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-239.851+17.631-BOK-20220424-VFID3948-r-shifted.fits
+no match for  /data-pool/Halpha/coadds/all-virgo-coadds/VF-246.890+21.522-BOK-20220426-VFID3598-r-shifted.fits
+```
+
+```
+rfinn@draco:/data-pool/Halpha/halphagui-output-20240521$ cd ../coadds/all-virgo-coadds
+rfinn@draco:/data-pool/Halpha/coadds/all-virgo-coadds$ ls *BOK-20210416-VFID1844*
+VF-153.443+43.506-BOK-20210416-VFID1844-Ha4.cat         VF-153.443+43.506-BOK-20210416-VFID1844-Ha4.fits         VF-153.444+43.506-BOK-20210416-VFID1844-r-shifted.fits
+VF-153.443+43.506-BOK-20210416-VFID1844-Ha4-CS.fits     VF-153.443+43.506-BOK-20210416-VFID1844-Ha4.weight.fits  VF-153.444+43.506-BOK-20210416-VFID1844-r.weight-shifted.fits
+VF-153.443+43.506-BOK-20210416-VFID1844-Ha4-CS-ZP.fits  VF-153.443+43.506-BOK-20210416-VFID1844_pan_tab.csv
+```
+
+Renaming r-band to match:
+```
+mv VF-153.444+43.506-BOK-20210416-VFID1844-r-shifted.fits VF-153.443+43.506-BOK-20210416-VFID1844-r-shifted.fits
+mv VF-153.444+43.506-BOK-20210416-VFID1844-r.weight-shifted.fits VF-153.443+43.506-BOK-20210416-VFID1844-r.weight-shifted.fits
+```
+
+Fixing all
+
+```
+mv VF-153.444+43.506-BOK-20210416-VFID1844-r-shifted.fits VF-153.443+43.506-BOK-20210416-VFID1844-r-shifted.fits
+mv VF-153.444+43.506-BOK-20210416-VFID1844-r.weight-shifted.fits VF-153.443+43.506-BOK-20210416-VFID1844-r.weight-shifted.fits
+mv VF-182.849+42.809-BOK-20210414-VFID1901-r-shifted.fits VF-182.849+42.808-BOK-20210414-VFID1901-r-shifted.fits
+mv VF-182.849+42.809-BOK-20210414-VFID1901-r.weight-shifted.fits VF-182.849+42.808-BOK-20210414-VFID1901-r.weight-shifted.fits
+mv VF-193.962+29.362-BOK-20210416-VFID2997-r-shifted.fits VF-193.962+29.363-BOK-20210416-VFID2997-r-shifted.fits
+mv VF-193.962+29.362-BOK-20210416-VFID2997-r.weight-shifted.fits VF-193.962+29.363-BOK-20210416-VFID2997-r.weight-shifted.fits
+mv VF-204.718+33.227-BOK-20220426-VFID2661-r-shifted.fits VF-204.718+33.228-BOK-20220426-VFID2661-r-shifted.fits
+mv VF-204.718+33.227-BOK-20220426-VFID2661-r.weight-shifted.fits VF-204.718+33.228-BOK-20220426-VFID2661-r.weight-shifted.fits
+mv VF-217.952+07.680-BOK-20210414-VFID5541-r-shifted.fits VF-217.952+07.681-BOK-20210414-VFID5541-r-shifted.fits
+mv VF-217.952+07.680-BOK-20210414-VFID5541-r.weight-shifted.fits VF-217.952+07.681-BOK-20210414-VFID5541-r.weight-shifted.fits
+mv VF-239.851+17.631-BOK-20220424-VFID3948-r-shifted.fits VF-239.851+17.630-BOK-20220424-VFID3948-r-shifted.fits
+mv VF-239.851+17.631-BOK-20220424-VFID3948-r.weight-shifted.fits VF-239.851+17.630-BOK-20220424-VFID3948-r.weight-shifted.fits
+mv VF-246.890+21.523-BOK-20220426-VFID3598-r-shifted.fits
+mv VF-246.890+21.523-BOK-20220426-VFID3598-r-shifted.fits VF-246.890+21.523-BOK-20220426-VFID3598-r-shifted.fits
+mv VF-246.890+21.522-BOK-20220426-VFID3598-r-shifted.fits VF-246.890+21.523-BOK-20220426-VFID3598-r-shifted.fits
+mv VF-246.890+21.522-BOK-20220426-VFID3598-r.weight-shifted.fits VF-246.890+21.523-BOK-20220426-VFID3598-r.weight-shifted.fits
+```
+
 DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...  BUT need to make sure that the correct image was used when creating the cutouts, so run this through the gui again.
 
 
