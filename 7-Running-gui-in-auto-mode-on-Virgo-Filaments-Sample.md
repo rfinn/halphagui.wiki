@@ -351,6 +351,18 @@ This creates
 outtab_name = 'halphagui-output-combined-{}.fits'.format(str_date_today)
 ```
 
+**2024-05-22**
+
+Running and get
+```
+Found 225 files to stack
+
+getting total number of lines
+nlines = 869
+filling in output table
+writing output table
+```
+
 From laptop:
 ```
 cd ~/research/Virgo/halpha-tables/
