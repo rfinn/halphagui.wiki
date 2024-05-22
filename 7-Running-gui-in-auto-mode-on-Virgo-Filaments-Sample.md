@@ -102,6 +102,11 @@ Made some updates, and the gui is taking A LOT longer to run, like 41 sec per ta
 * The dramatic increase in computation time could also be due to running STATMORPH, as this code is pretty slow.
 
 
+**After Updating Cutout Sizes**: output from parallel
+
+```
+ETA: 0s Left: 0 AVG: 66.75s  local:0/225/100%/66.8s
+```
 
 ## When things go wrong
 
