@@ -351,7 +351,7 @@ This creates
 outtab_name = 'halphagui-output-combined-{}.fits'.format(str_date_today)
 ```
 
-**2024-05-22**
+### Output from 2024-05-22
 
 Running and get
 ```
@@ -363,12 +363,16 @@ filling in output table
 writing output table
 ```
 
+### Transferring to Laptop
 From laptop:
 ```
 cd ~/research/Virgo/halpha-tables/
 scp draco:/data-pool/Halpha/halphagui-output-20230712/halphagui-output* .
 ```
-  
+#### QC Checks
+I opened the 2022-05-24 file in topcat and sorted by `GAL_RA`.  A total of 28 galaxies have `ELLIP_RA == 0`, and these come from several different coadds. However, a large number come from `VF-208.704+40.670-BOK-20210417-VFID2068` so going to run that one again.
+
+### Incorporate into v2 catalogs
 To incorporate the halpha info into the v2 tables, I need to update the filename in `write_subtables_v2.py` and then rerun that:
 
 ```python
