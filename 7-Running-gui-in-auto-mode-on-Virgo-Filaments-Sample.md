@@ -187,7 +187,7 @@ sethead HAIMAGE=VF-153.443+43.506-BOK-20210416-VFID1844-Ha4.fits VF-153.443+43.5
 
 
 
-#### Other Issues
+#### Alignment Issues
 For two of the shifted images, I am getting error when running SE in two image mode: `> *Error*: Frames have different sizes`
 
 Problematic coadds are:
@@ -195,6 +195,21 @@ Problematic coadds are:
 /data-pool/Halpha/coadds/all-virgo-coadds/VF-239.851+17.630-BOK-20220424-VFID3948-r-shifted.fits
 /data-pool/Halpha/coadds/all-virgo-coadds/VF-246.890+21.523-BOK-20220426-VFID3598-r-shifted.fits
 ```
+
+Actually, there are 30 images that were affected.  I updated the INT shift images to explicitly specify the output size.
+
+In /data-pool/Halpha/coadds/all-virgo-coadds:
+```
+python ~/github/Virgo/programs/get_coadd_names.py --bokonly
+cp virgo-bok-coadds-fullpath.txt ../../halphagui-output-20240521/.
+```
+
+Then in /data-pool/Halpha/halphagui-output-20240521
+```
+parallel --eta python ~/github/halphagui/batch_gui.py --oneimage :::: virgo-bok-coadds-fullpath.txt
+```
+
+#### Other Issues
 
 DONE TODO: The Bok r-band image ([coadd website](https://facultyweb.siena.edu/~rfinn/virgo/coadds/VF-235.011+12.538-BOK-20210418-VFID4796/VF-235.011+12.538-BOK-20210418-VFID4796.html)) was not properly corrected for ZP offset - need to look upstream to figure out where this failed...  BUT need to make sure that the correct image was used when creating the cutouts, so run this through the gui again.
 
