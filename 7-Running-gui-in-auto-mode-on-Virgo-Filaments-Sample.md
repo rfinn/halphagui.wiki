@@ -419,6 +419,10 @@ cd ~/research/Virgo/tables-north/v2/
 rsync -avz * draco:research/Virgo/tables-north/v2/.
 ```
 
+# Run color-based continuum subtraction
+
+See instructions [here](https://github.com/rfinn/havirgo/wiki/01-%E2%80%90-Workflow) for reprojecting legacy g and r images to halpha, and then creating continuum subtraction
+
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
 
