@@ -264,6 +264,9 @@ This creates a list of 859 (2024-01-04) cutout directories, which includes objec
 
 A few galaxies were missing from field that contains VFID1167-M109.  Reran on 2024-03-17 and total is now 862 galaxies.  
 
+
+**2024-05-22 run has 868 galaxies!**
+
 ## Test one galaxy
 ```
 python ~/github/HalphaImaging/python3/generate_all_cutout_plots.py --onegal VFID3236-NGC2592-BOK-20220425-VFID3248
