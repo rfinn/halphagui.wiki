@@ -55,8 +55,11 @@ conda activate halphagui
 
 # Additional Required Software (non-python)
 * galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
-* source extractor (packages available for linux machines, and for mac through macports)
 
+
+<!-- installed with conda
+* source extractor (packages available for linux machines, and for mac through macports)
+-->
 
 ### Scamp ##
 - anaconda3 libraries were not found by scamp.
