@@ -21,6 +21,7 @@ OR
 ## Using a Virtual Environment (conda instructions below)
 These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
 
+<!---
 ### Create a Virtual Environment
 ```
 cd github/halphagui
@@ -37,11 +38,13 @@ Install python requirements
 ```
 pip3 install -r requirements.txt
 ```
+-->
+
 ## Creating a conda environment
 
 Create a conda environment called halphagui (or whatever you want to name it):
 ```
-conda create -n halphagui python=3.9
+conda env create -f halphagui.yml
 ```
 
 Then activate your new environment:
@@ -49,22 +52,12 @@ Then activate your new environment:
 conda activate halphagui
 ```
 
-And install the python requirements:
 
-```
-pip3 install -r requirements.txt
-```
 
 # Additional Required Software (non-python)
 * galfit - https://users.obs.carnegiescience.edu/peng/work/galfit/galfit.html
 * source extractor (packages available for linux machines, and for mac through macports)
 
-
-### source extractor installation
-
-```
-conda install -c conda-forge astromatic-source-extractor 
-```
 
 ### Scamp ##
 - anaconda3 libraries were not found by scamp.
