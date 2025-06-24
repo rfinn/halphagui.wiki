@@ -16,12 +16,11 @@ OR
 
 # Python Installation
 
-
-
+<!---
 ## Using a Virtual Environment (conda instructions below)
 These instructions are based on [these tutorials from software carpentry](https://carpentries-incubator.github.io/python-intermediate-development/12-virtual-environments/index.html) 
 
-<!---
+
 ### Create a Virtual Environment
 ```
 cd github/halphagui
