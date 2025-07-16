@@ -31,6 +31,8 @@ then activate environment
 source venv/bin/activate
 ```
 
+
+
 ### Install required modules 
 Install python requirements
 
@@ -51,6 +53,11 @@ Then activate your new environment:
 conda activate halphagui
 ```
 
+Then install swarp in your conda environment (just need to do this once).
+
+```
+conda install conda-forge::astromatic-swarp
+```
 
 
 # Additional Required Software (non-python)
