@@ -74,7 +74,7 @@ conda install conda-forge::astromatic-swarp
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0
   - sudo ln -s /usr/local/anaconda3/pkgs/openssl-1.0.2p-h14c3975_0/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0
 
-
+<!--
 ### SWARP ##
 On a mac, you can install swarp using macports (https://www.macports.org/).
 
@@ -82,6 +82,7 @@ In your terminal, type:
 ```
 port install swarp
 ```
+-->
 
 ### Test ginga
 
